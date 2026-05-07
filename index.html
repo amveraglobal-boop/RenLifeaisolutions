@@ -12,11 +12,31 @@
             box-sizing: border-box;
         }
 
+        :root {
+            --text-dark: #1A1A2E;
+            --text-mid: #5C6A7A;
+            --text-light: #8A94A6;
+            --accent: #22c55e;
+            --accent-hover: #16a34a;
+            --accent-soft: rgba(34,197,94,0.10);
+            --white: #ffffff;
+            --card-bg: rgba(255,255,255,0.65);
+            --card-border: rgba(255,255,255,0.4);
+            --card-shadow: rgba(0,0,0,0.08);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: var(--text-dark);
             min-height: 100vh;
+            background: linear-gradient(135deg, #B8F5C2 0%, #F2F0B5 100%) fixed;
+            background-attachment: fixed;
+            overflow-x: hidden;
         }
 
         /* Navbar */
@@ -26,10 +46,11 @@
             left: 0;
             right: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.9);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-            border-bottom: 1px solid rgba(128, 0, 0, 0.1);
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+            border-bottom: 1px solid rgba(255,255,255,0.5);
         }
 
         .navbar-container {
@@ -53,31 +74,25 @@
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            background: #800000;
+            background: var(--accent);
             display: flex;
             align-items: center;
             justify-content: center;
             color: white;
             font-weight: bold;
             font-size: 0.875rem;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
         }
 
         .logo-text {
-            color: #800000;
+            color: var(--text-dark);
             font-weight: bold;
-            font-size: 1rem;
+            font-size: 1.125rem;
         }
 
         .logo-text span {
-            color: #6b7280;
+            color: var(--accent);
             font-weight: 500;
-        }
-
-        .logo-circle {
-            width: 28px;
-            height: 28px;
-            font-size: 0.75rem;
         }
 
         .nav-links {
@@ -87,15 +102,15 @@
         }
 
         .nav-links a {
-            color: #4b5563;
+            color: var(--text-mid);
             text-decoration: none;
             font-size: 0.875rem;
             font-weight: 500;
-            transition: color 0.3s;
+            transition: color 0.2s;
         }
 
         .nav-links a:hover {
-            color: #800000;
+            color: var(--text-dark);
         }
 
         .nav-buttons {
@@ -108,34 +123,38 @@
         }
 
         .btn {
-            padding: 0.5rem 0.875rem;
-            border-radius: 0.5rem;
-            font-size: 0.8rem;
+            padding: 0.5rem 1rem;
+            border-radius: 9px;
+            font-size: 0.875rem;
             font-weight: 600;
             text-decoration: none;
-            transition: all 0.3s;
+            transition: all 0.2s;
             display: inline-block;
             white-space: nowrap;
         }
 
         .btn-outline {
-            border: 2px solid #800000;
-            color: #800000;
+            border: 1.5px solid var(--accent);
+            color: var(--accent);
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(6px);
         }
 
         .btn-outline:hover {
-            background: #800000;
+            background: var(--accent);
             color: white;
+            transform: translateY(-2px);
         }
 
         .btn-primary {
-            background: #800000;
+            background: var(--accent);
             color: white;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
         }
 
         .btn-primary:hover {
-            background: #5c0000;
+            background: var(--accent-hover);
+            transform: translateY(-2px);
         }
 
         /* Hero Section */
@@ -146,89 +165,50 @@
             align-items: center;
             justify-content: center;
             overflow: hidden;
-            background: #0a0a0f;
+            background: transparent;
             padding-top: 64px;
             text-align: center;
             padding: 64px 20px 20px;
         }
 
-        /* GRID BACKGROUND */
+        /* Green / Mint blob */
         .hero::before {
             content: "";
             position: absolute;
-            width: 200%;
-            height: 200%;
-            background-image: 
-                linear-gradient(rgba(0, 255, 255, 0.15) 2px, transparent 2px),
-                linear-gradient(90deg, rgba(0, 255, 255, 0.15) 2px, transparent 2px);
-            background-size: 50px 50px;
-            transform: rotate(0deg);
-            animation: moveGrid 15s linear infinite;
+            width: 680px;
+            height: 680px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(184,245,194,0.35), transparent 70%);
+            filter: blur(80px);
+            top: -120px;
+            left: -120px;
             z-index: 0;
         }
 
-        @keyframes moveGrid {
-            0% {
-                transform: translateX(0) translateY(0);
-            }
-            100% {
-                transform: translateX(50px) translateY(50px);
-            }
-        }
-
-        /* NEON GLOW OVERLAY 1 - Cyan */
-        .hero-overlay {
+        /* Yellow tint blob */
+        .hero::after {
+            content: "";
             position: absolute;
-            width: 800px;
-            height: 800px;
-            top: -200px;
-            left: -200px;
-            background: radial-gradient(circle, rgba(0, 255, 255, 0.4), transparent 60%);
-            filter: blur(100px);
-            animation: pulseGlow 4s infinite ease-in-out;
-            z-index: 1;
+            width: 620px;
+            height: 620px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(242,240,181,0.4), transparent 70%);
+            filter: blur(90px);
+            bottom: -120px;
+            right: -80px;
+            z-index: 0;
         }
 
-        /* NEON GLOW OVERLAY 2 - Purple */
-        .hero-overlay-2 {
-            position: absolute;
-            width: 700px;
-            height: 700px;
-            bottom: -150px;
-            right: -150px;
-            background: radial-gradient(circle, rgba(122, 92, 255, 0.4), transparent 60%);
-            filter: blur(100px);
-            animation: pulseGlow2 5s infinite ease-in-out;
-            z-index: 1;
+        .hero-bg {
+            display: none;
         }
 
-        /* NEON GLOW OVERLAY 3 - Pink */
-        .hero-overlay-3 {
-            position: absolute;
-            width: 600px;
-            height: 600px;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: radial-gradient(circle, rgba(255, 0, 255, 0.3), transparent 60%);
-            filter: blur(120px);
-            animation: pulseGlow3 6s infinite ease-in-out;
-            z-index: 1;
+        .hero-circle-1 {
+            display: none;
         }
 
-        @keyframes pulseGlow {
-            0%, 100% { transform: scale(1); opacity: 0.7; }
-            50% { transform: scale(1.2); opacity: 1; }
-        }
-
-        @keyframes pulseGlow2 {
-            0%, 100% { transform: scale(1.1); opacity: 0.6; }
-            50% { transform: scale(1); opacity: 1; }
-        }
-
-        @keyframes pulseGlow3 {
-            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
-            50% { transform: translate(-50%, -50%) scale(1.3); opacity: 0.9; }
+        .hero-circle-2 {
+            display: none;
         }
 
         .hero-content {
@@ -237,7 +217,7 @@
             margin: 0 auto;
             padding: 8rem 1rem;
             text-align: center;
-            color: white;
+            color: var(--text-dark);
             z-index: 2;
         }
 
@@ -245,61 +225,52 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: var(--accent-soft);
+            border: 1px solid rgba(34,197,94,0.22);
             border-radius: 9999px;
             padding: 0.375rem 1rem;
             font-size: 0.875rem;
             margin-bottom: 2rem;
             backdrop-filter: blur(10px);
+            color: var(--accent);
+            font-weight: 600;
         }
 
         .pulse-dot {
             width: 8px;
             height: 8px;
             border-radius: 50%;
-            background: #4ade80;
+            background: var(--accent);
             animation: pulse 2s infinite;
         }
 
         @keyframes pulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.5; }
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.3); }
         }
 
         h1 {
             font-size: 3.5rem;
-            font-weight: 700;
-            line-height: 1.2;
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -1.5px;
             margin-bottom: 1.5rem;
-            background: linear-gradient(90deg, #00f5ff, #ff00ff, #7a5cff);
-            background-size: 200% auto;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: gradientShift 3s ease infinite;
-        }
-
-        @keyframes gradientShift {
-            0%, 100% { background-position: 0% center; }
-            50% { background-position: 100% center; }
+            color: var(--text-dark);
         }
 
         .highlight {
-            background: linear-gradient(90deg, #fde047, #ff00ff, #00f5ff);
-            background-size: 200% auto;
+            background: linear-gradient(90deg, #22c55e, #F2F0B5);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            animation: gradientShift 3s ease infinite;
         }
 
         .hero p {
-            font-size: 1.2rem;
-            color: #b0b0c3;
+            font-size: 1.125rem;
+            color: var(--text-mid);
             max-width: 800px;
             margin: 0 auto 2.5rem;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         .hero-buttons {
@@ -311,53 +282,38 @@
         }
 
         .btn-hero {
-            padding: 14px 28px;
-            border-radius: 30px;
+            padding: 13px 28px;
+            border-radius: 11px;
             font-size: 1rem;
             font-weight: 600;
             text-decoration: none;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
             cursor: pointer;
             display: inline-block;
         }
 
         .btn-hero-primary {
-            background: linear-gradient(90deg, #00f5ff, #7a5cff);
-            background-size: 200% auto;
-            color: #000;
-            box-shadow: 0 0 30px rgba(0, 255, 255, 0.7), 0 0 60px rgba(122, 92, 255, 0.5);
+            background: white;
+            color: var(--accent);
+            box-shadow: 0 6px 20px rgba(34,197,94,0.38);
             border: none;
-            animation: buttonPulse 2s ease infinite;
         }
 
         .btn-hero-primary:hover {
-            transform: translateY(-5px) scale(1.05);
-            box-shadow: 0 0 50px rgba(0, 255, 255, 1), 0 0 100px rgba(122, 92, 255, 0.8);
-            background-position: 100% center;
-        }
-
-        @keyframes buttonPulse {
-            0%, 100% { 
-                box-shadow: 0 0 30px rgba(0, 255, 255, 0.7), 0 0 60px rgba(122, 92, 255, 0.5); 
-            }
-            50% { 
-                box-shadow: 0 0 40px rgba(0, 255, 255, 0.9), 0 0 80px rgba(122, 92, 255, 0.7); 
-            }
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(34,197,94,0.5);
         }
 
         .btn-hero-secondary {
-            border: 2px solid rgba(0, 255, 255, 0.5);
-            color: white;
-            backdrop-filter: blur(10px);
-            background: rgba(0, 255, 255, 0.05);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            border: 1.5px solid rgba(0,0,0,0.1);
+            color: var(--text-dark);
+            backdrop-filter: blur(6px);
+            background: rgba(255,255,255,0.7);
         }
 
         .btn-hero-secondary:hover {
-            border-color: #00f5ff;
-            background: rgba(0, 255, 255, 0.1);
-            box-shadow: 0 0 30px rgba(0, 255, 255, 0.7), inset 0 0 20px rgba(0, 255, 255, 0.2);
-            transform: translateY(-3px);
+            background: rgba(255,255,255,0.95);
+            transform: translateY(-4px);
         }
 
         .hero-stats {
@@ -367,7 +323,7 @@
             gap: 2rem;
             max-width: 500px;
             margin: 4rem auto 0;
-            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-top: 1px solid rgba(0,0,0,0.1);
             padding-top: 2.5rem;
         }
 
@@ -378,11 +334,11 @@
         .stat-value {
             font-size: 1.875rem;
             font-weight: bold;
-            color: white;
+            color: var(--text-dark);
         }
 
         .stat-label {
-            color: rgba(255, 255, 255, 0.6);
+            color: var(--text-mid);
             font-size: 0.875rem;
             margin-top: 0.25rem;
         }
@@ -390,7 +346,11 @@
         /* Ad Banner */
         .ad-banner {
             padding: 3rem 0;
-            background: #f9f9f9;
+            background: rgba(255,255,255,0.35);
+            border-top: 1px solid rgba(255,255,255,0.5);
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
         }
 
         .ad-banner-container {
@@ -406,9 +366,12 @@
             width: 100%;
             max-width: 700px;
             height: 250px;
-            background: linear-gradient(to right, #5c0000, #800000, #a00000);
-            border-radius: 1rem;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1.5px solid var(--card-border);
+            border-radius: 20px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.09), 0 1px 0 rgba(255,255,255,0.8) inset;
             overflow: hidden;
             position: relative;
             text-decoration: none;
@@ -416,8 +379,8 @@
         }
 
         .ad-card:hover {
-            transform: scale(1.02);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
         }
 
         .ad-card-bg {
@@ -436,7 +399,7 @@
             justify-content: center;
             padding: 2rem;
             text-align: center;
-            color: white;
+            color: var(--text-dark);
         }
 
         .ad-icon {
@@ -453,7 +416,7 @@
         .ad-subtitle {
             font-size: 1.5rem;
             font-weight: bold;
-            color: #fde047;
+            color: var(--accent);
             margin-bottom: 1rem;
         }
 
@@ -461,17 +424,19 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            background: white;
-            color: #800000;
+            background: var(--accent);
+            color: white;
             padding: 0.75rem 1.5rem;
-            border-radius: 0.5rem;
+            border-radius: 11px;
             font-weight: bold;
             font-size: 0.875rem;
-            transition: all 0.3s;
+            transition: all 0.2s;
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
         }
 
         .ad-card:hover .ad-cta {
-            background: #fde047;
+            background: var(--accent-hover);
+            transform: translateY(-2px);
         }
 
         /* Sections */
@@ -486,7 +451,15 @@
 
         .section-tag {
             display: inline-block;
-            background: rgba(128, 0, 0, 0.1);
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 0.875rem;
+            font-weight: 600;
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(34,197,94,0.22);
+        }
             color: #800000;
             font-size: 0.875rem;
             font-weight: 600;
@@ -498,20 +471,20 @@
         .section-title {
             font-size: 2.25rem;
             font-weight: bold;
-            color: #111827;
+            color: var(--text-dark);
             margin-bottom: 1rem;
         }
 
         .section-divider {
             width: 64px;
             height: 4px;
-            background: #800000;
+            background: var(--accent);
             margin: 1rem auto;
             border-radius: 9999px;
         }
 
         .section-description {
-            color: #6b7280;
+            color: var(--text-mid);
             max-width: 800px;
             margin: 0 auto;
             font-size: 1.125rem;
@@ -532,14 +505,17 @@
 
         .category-card {
             padding: 1.5rem;
-            border-radius: 1rem;
-            border: 1px solid;
+            border-radius: 16px;
+            border: 1.5px solid;
             transition: all 0.3s;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
         }
 
         .category-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.12);
         }
 
         .category-header {
@@ -554,7 +530,7 @@
         .category-icon {
             width: 56px;
             height: 56px;
-            border-radius: 0.75rem;
+            border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -564,7 +540,7 @@
         .category-title {
             font-size: 0.875rem;
             font-weight: bold;
-            color: #1f2937;
+            color: var(--text-dark);
         }
 
         .tool-list {
@@ -581,14 +557,14 @@
         }
 
         .checkmark {
-            color: #800000;
+            color: var(--accent);
             font-weight: bold;
             margin-top: 2px;
             flex-shrink: 0;
         }
 
         .tool-name {
-            color: #374151;
+            color: var(--text-mid);
             line-height: 1.4;
         }
 
@@ -601,24 +577,27 @@
 
         .feature-card {
             position: relative;
-            background: linear-gradient(to bottom right, white, #f9fafb);
-            border: 1px solid #e5e7eb;
-            border-radius: 1rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid var(--card-border);
+            border-radius: 16px;
             padding: 1.5rem;
             transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
         }
 
         .feature-card:hover {
-            border-color: rgba(128, 0, 0, 0.3);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border-color: rgba(34,197,94,0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
             transform: translateY(-8px);
         }
 
         .feature-icon {
             width: 56px;
             height: 56px;
-            background: rgba(128, 0, 0, 0.08);
-            border-radius: 1rem;
+            background: rgba(34,197,94,0.12);
+            border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -628,12 +607,12 @@
         }
 
         .feature-card:hover .feature-icon {
-            background: rgba(128, 0, 0, 0.15);
+            background: rgba(34,197,94,0.20);
         }
 
         .feature-title {
             font-weight: bold;
-            color: #111827;
+            color: var(--text-dark);
             font-size: 1rem;
             margin-bottom: 0.75rem;
             display: flex;
@@ -642,7 +621,7 @@
         }
 
         .feature-desc {
-            color: #6b7280;
+            color: var(--text-mid);
             font-size: 0.875rem;
             line-height: 1.6;
         }
@@ -655,26 +634,29 @@
         }
 
         .tool-card {
-            background: white;
-            border-radius: 1rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 16px;
             padding: 1.5rem;
-            border: 1px solid #e5e7eb;
+            border: 1.5px solid var(--card-border);
             transition: all 0.3s;
             display: flex;
             flex-direction: column;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
         }
 
         .tool-card:hover {
-            border-color: rgba(128, 0, 0, 0.25);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(34,197,94,0.35);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
             transform: translateY(-8px);
         }
 
         .tool-icon {
             width: 64px;
             height: 64px;
-            background: linear-gradient(to bottom right, rgba(128, 0, 0, 0.08), rgba(128, 0, 0, 0.15));
-            border-radius: 1rem;
+            background: linear-gradient(to bottom right, rgba(34,197,94,0.12), rgba(34,197,94,0.20));
+            border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -699,19 +681,19 @@
         .tool-card-title {
             font-size: 1.125rem;
             font-weight: bold;
-            color: #111827;
+            color: var(--text-dark);
             margin-bottom: 0.25rem;
         }
 
         .tool-tagline {
-            color: #800000;
+            color: var(--accent);
             font-weight: 600;
             font-size: 0.875rem;
             margin-bottom: 0.75rem;
         }
 
         .tool-card-desc {
-            color: #6b7280;
+            color: var(--text-mid);
             font-size: 0.875rem;
             line-height: 1.6;
             flex: 1;
@@ -722,7 +704,7 @@
             display: inline-flex;
             align-items: center;
             gap: 0.375rem;
-            color: #800000;
+            color: var(--accent);
             font-weight: 600;
             font-size: 0.875rem;
             text-decoration: none;
@@ -737,7 +719,9 @@
         .cta-section {
             position: relative;
             overflow: hidden;
-            background: linear-gradient(135deg, #5c0000 0%, #800000 50%, #a00000 100%);
+            background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
         }
 
         .cta-content {
@@ -746,7 +730,7 @@
             margin: 0 auto;
             padding: 0 1rem;
             text-align: center;
-            color: white;
+            color: var(--text-dark);
         }
 
         .cta-title {
@@ -754,10 +738,11 @@
             font-weight: bold;
             margin-bottom: 1.5rem;
             line-height: 1.2;
+            color: var(--text-dark);
         }
 
         .cta-description {
-            color: rgba(255, 255, 255, 0.75);
+            color: var(--text-mid);
             font-size: 1.125rem;
             margin-bottom: 2.5rem;
             line-height: 1.6;
@@ -773,14 +758,16 @@
 
         .cta-note {
             margin-top: 2rem;
-            color: rgba(255, 255, 255, 0.5);
+            color: var(--text-light);
             font-size: 0.875rem;
         }
 
         /* Footer */
         footer {
-            background: #111827;
-            color: #9ca3af;
+            background: rgba(26,26,46,0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: var(--text-light);
             padding: 3rem 0;
         }
 
@@ -817,7 +804,7 @@
         .footer-link {
             display: inline-block;
             margin-top: 1rem;
-            color: #a00000;
+            color: var(--accent);
             font-size: 0.875rem;
             font-weight: 500;
             text-decoration: none;
@@ -825,7 +812,7 @@
         }
 
         .footer-link:hover {
-            color: #ef4444;
+            color: var(--accent-hover);
         }
 
         .footer-heading {
@@ -864,13 +851,13 @@
         }
 
         .footer-bottom a {
-            color: #a00000;
+            color: var(--accent);
             text-decoration: none;
             transition: color 0.3s;
         }
 
         .footer-bottom a:hover {
-            color: #ef4444;
+            color: var(--accent-hover);
         }
 
         /* RESPONSIVE */
@@ -887,9 +874,8 @@
                 padding: 4rem 1rem;
             }
 
-            .hero-overlay,
-            .hero-overlay-2,
-            .hero-overlay-3 {
+            .hero::before,
+            .hero::after {
                 width: 400px;
                 height: 400px;
             }
@@ -968,8 +954,8 @@
                 <li><a href="#featured">Featured</a></li>
             </ul>
             <div class="nav-buttons">
-                <a href="https://raha.live/chat" class="btn btn-outline">Book Demo</a>
-                <a href="https://raha.live/chat" class="btn btn-primary">Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn btn-outline">Book Demo</a>
+                <a href="https://wa.me/919891064101" class="btn btn-primary">Start Free Trial</a>
             </div>
         </div>
     </nav>
@@ -997,7 +983,7 @@
             </p>
 
             <div class="hero-buttons">
-                <a href="https://raha.live/chat" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
                 <a href="#featured" class="btn-hero btn-hero-secondary">Explore Software →</a>
             </div>
 
@@ -1021,7 +1007,7 @@
     <!-- Ad Banner -->
     <section class="ad-banner">
         <div class="ad-banner-container">
-            <a href="https://raha.live/chat" target="_blank" rel="noopener noreferrer" class="ad-card">
+            <a href="https://wa.me/919891064101" target="_blank" rel="noopener noreferrer" class="ad-card">
                 <div class="ad-card-bg"></div>
                 <div class="ad-card-content">
                     <div class="badge">
@@ -1029,8 +1015,8 @@
                         FEATURED PARTNER
                     </div>
                     <div class="ad-icon">🤖</div>
-                    <h3 class="ad-title">Talk to RenLife AI Robo</h3>
-                    <p class="ad-subtitle">Appointment Booking System</p>
+                    <h3 class="ad-title">Talk to RenLife AI Voice</h3>
+                    <p class="ad-subtitle">Appointment Booking & AI Support System</p>
                     <div class="ad-cta">
                         Try It Now
                         <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1043,7 +1029,7 @@
     </section>
 
     <!-- What You Get Section -->
-    <section id="tools" style="background: #f9f9f9;">
+    <section id="tools" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Complete Suite</span>
@@ -1103,7 +1089,7 @@
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Sales Pipeline Tracker</span></div>
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Proposal & Quotation Generator</span></div>
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Business Card Scanner CRM</span></div>
-                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Customer Follow-up Reminder System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Caller & Follow-up System</span></div>
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Call Tracking CRM</span></div>
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">WhatsApp Marketing Bot & CRM</span></div>
                         <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Cold Email Automation</span></div>
@@ -1191,7 +1177,7 @@
     </section>
 
     <!-- Why Choose Us -->
-    <section id="why-us" style="background: white;">
+    <section id="why-us" style="background: transparent;">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Our Advantage</span>
@@ -1251,7 +1237,7 @@
     </section>
 
     <!-- Featured Tools -->
-    <section id="featured" style="background: #f9f9f9;">
+    <section id="featured" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Spotlight</span>
@@ -1368,8 +1354,8 @@
             </p>
 
             <div class="cta-buttons">
-                <a href="https://raha.live/chat" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
-                <a href="https://raha.live/chat" class="btn-hero btn-hero-secondary">📅 Book a Demo</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary">📅 Book a Demo</a>
             </div>
 
             <p class="cta-note">
@@ -1390,7 +1376,7 @@
                     <p class="footer-description">
                         AI-powered software to automate and grow your business — built for small and medium teams.
                     </p>
-                    <a href="https://renlifeusashop.com" class="footer-link">← Back to RenLife USA Shop</a>
+                    <a href="https://renlifeusashop.com" class="footer-link">← Back to RenLife USA</a>
                 </div>
 
                 <div>
@@ -1399,7 +1385,7 @@
                         <li><a href="#tools">Software</a></li>
                         <li><a href="#why-us">Why Us</a></li>
                         <li><a href="#featured">Featured</a></li>
-                        <li><a href="https://raha.live/chat">Book Demo</a></li>
+                        <li><a href="https://wa.me/919891064101">Book Demo</a></li>
                     </ul>
                 </div>
 
@@ -1414,7 +1400,7 @@
             </div>
 
             <div class="footer-bottom">
-                <span>© 2026 RenLife USA. All rights reserved.</span>
+                <span>© 2026 Renisma Global Private Limited. All rights reserved.</span>
                 <span>
                     A subdomain of <a href="https://renlifeusashop.com">renlifeusashop.com</a>
                 </span>
