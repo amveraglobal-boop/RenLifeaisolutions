@@ -15,6 +15,22 @@
       gtag('config', 'AW-10790336991');
     </script>
     
+    <!-- Event snippet for Contact conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-10790336991/s7DDCKiXuKkcEN_znZko',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+    
     <style>
         * {
             margin: 0;
@@ -1364,8 +1380,8 @@
             </p>
 
             <div class="cta-buttons">
-                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">🚀 Start Free Trial</a>
-                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">📅 Book a Demo</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary" onclick="return gtag_report_conversion('https://wa.me/919891064101');">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary" onclick="return gtag_report_conversion('https://wa.me/919891064101');">📅 Book a Demo</a>
             </div>
 
             <p class="cta-note">
@@ -1395,7 +1411,7 @@
                         <li><a href="#tools">Software</a></li>
                         <li><a href="#why-us">Why Us</a></li>
                         <li><a href="#featured">Featured</a></li>
-                        <li><a href="https://wa.me/919891064101" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">Book Demo</a></li>
+                        <li><a href="https://wa.me/919891064101" onclick="return gtag_report_conversion('https://wa.me/919891064101');">Book Demo</a></li>
                     </ul>
                 </div>
 
