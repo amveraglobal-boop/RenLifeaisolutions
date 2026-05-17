@@ -487,13 +487,6 @@
             margin-bottom: 1rem;
             border: 1px solid rgba(34,197,94,0.22);
         }
-            color: #800000;
-            font-size: 0.875rem;
-            font-weight: 600;
-            padding: 0.375rem 1rem;
-            border-radius: 9999px;
-            margin-bottom: 1rem;
-        }
 
         .section-title {
             font-size: 2.25rem;
@@ -744,6 +737,84 @@
             gap: 0.75rem;
         }
 
+        /* Lead Form CTA */
+        .lead-form-section {
+            padding: 2rem 0 1rem;
+        }
+
+        .lead-form-shell {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255,255,255,0.5);
+            border-radius: 28px;
+            padding: 2rem;
+            box-shadow: 0 18px 48px rgba(0,0,0,0.08);
+        }
+
+        .lead-form-copy {
+            max-width: 520px;
+        }
+
+        .lead-form-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.9rem;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .lead-form-title {
+            font-size: 2.25rem;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .lead-form-description {
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .lead-form-points {
+            list-style: none;
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .lead-form-points li {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .lead-form-embed {
+            background: rgba(255,255,255,0.88);
+            border: 1px solid rgba(34,197,94,0.14);
+            border-radius: 22px;
+            padding: 0.75rem;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.5);
+        }
+
+        .lead-form-embed iframe {
+            width: 100%;
+            height: 520px;
+            border: 0;
+            border-radius: 16px;
+            background: white;
+        }
+
         /* CTA Section */
         .cta-section {
             position: relative;
@@ -972,6 +1043,11 @@
             .nav-buttons .btn-outline {
                 display: inline-block;
             }
+
+            .lead-form-shell {
+                grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+                padding: 2.5rem;
+            }
         }
 
         @media (min-width: 1024px) {
@@ -995,8 +1071,8 @@
                 <li><a href="#featured">Featured</a></li>
             </ul>
             <div class="nav-buttons">
-                <a href="https://wa.me/919891064101" class="btn btn-outline" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">Book Demo</a>
-                <a href="https://wa.me/919891064101" class="btn btn-primary" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn btn-outline">Book Demo</a>
+                <a href="https://wa.me/919891064101" class="btn btn-primary">Start Free Trial</a>
             </div>
         </div>
     </nav>
@@ -1024,7 +1100,7 @@
             </p>
 
             <div class="hero-buttons">
-                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary" onclick="gtag('event', 'conversion', {'send_to': 'AW-10790336991/MexCCNSqyt0ZEN_znZko'}); return true;">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
                 <a href="#featured" class="btn-hero btn-hero-secondary">Explore Software →</a>
             </div>
 
@@ -1217,6 +1293,33 @@
         </div>
     </section>
 
+    <section class="lead-form-section">
+        <div class="container">
+            <div class="lead-form-shell">
+                <div class="lead-form-copy">
+                    <span class="lead-form-kicker">Quick Enquiry Form</span>
+                    <h2 class="lead-form-title">Tell us what you need and we will suggest the right software stack.</h2>
+                    <p class="lead-form-description">
+                        Use this short form to share your business type, current workflow, and what you want to automate. We can then recommend the best RenLife AI setup for your team.
+                    </p>
+                    <ul class="lead-form-points">
+                        <li>Custom CRM and automation recommendations</li>
+                        <li>Faster demo scheduling with the right use case</li>
+                        <li>Helps us reply with a more relevant proposal</li>
+                    </ul>
+                </div>
+
+                <div class="lead-form-embed">
+                    <iframe
+                        src="https://tally.so/embed/816e1x?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                        title="RenLife AI enquiry form"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Why Choose Us -->
     <section id="why-us" style="background: transparent;">
         <div class="container">
@@ -1395,8 +1498,8 @@
             </p>
 
             <div class="cta-buttons">
-                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary" onclick="return gtag_report_conversion('https://wa.me/919891064101');">🚀 Start Free Trial</a>
-                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary" onclick="return gtag_report_conversion('https://wa.me/919891064101');">📅 Book a Demo</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary">📅 Book a Demo</a>
             </div>
 
             <p class="cta-note">

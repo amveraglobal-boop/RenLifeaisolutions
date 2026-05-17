@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RenLife AI CRM & Business Softwares - Automate & Grow Your Business</title>
+    <meta name="description" content="AI-powered CRM and business automation software for small and medium businesses. Voice booking, AI chatbots, HR tools, and 50+ business software solutions.">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10790336991"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-10790336991');
+    </script>
+    
+    <!-- Event snippet for Contact conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-10790336991/s7DDCKiXuKkcEN_znZko',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --text-dark: #1A1A2E;
+            --text-mid: #5C6A7A;
+            --text-light: #8A94A6;
+            --accent: #22c55e;
+            --accent-hover: #16a34a;
+            --accent-soft: rgba(34,197,94,0.10);
+            --white: #ffffff;
+            --card-bg: rgba(255,255,255,0.65);
+            --card-border: rgba(255,255,255,0.4);
+            --card-shadow: rgba(0,0,0,0.08);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%; /* Prevent font scaling in landscape on iOS */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            min-height: 100vh;
+            background: linear-gradient(135deg, #B8F5C2 0%, #F2F0B5 100%) fixed;
+            background-attachment: fixed;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: rgba(34, 197, 94, 0.2); /* Better tap feedback on mobile */
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+        }
+
+        .navbar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .logo-circle {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 0.875rem;
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
+        }
+
+        .logo-text {
+            color: var(--text-dark);
+            font-weight: bold;
+            font-size: 1.125rem;
+        }
+
+        .logo-text span {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-mid);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-dark);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .nav-buttons .btn-outline {
+            display: none;
+        }
+
+        .btn {
+            padding: 0.5rem 1rem;
+            border-radius: 9px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .btn-outline {
+            border: 1.5px solid var(--accent);
+            color: var(--accent);
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(6px);
+        }
+
+        .btn-outline:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: transparent;
+            padding-top: 64px;
+            text-align: center;
+            padding: 64px 20px 20px;
+        }
+
+        /* Green / Mint blob */
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 680px;
+            height: 680px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(184,245,194,0.35), transparent 70%);
+            filter: blur(80px);
+            top: -120px;
+            left: -120px;
+            z-index: 0;
+        }
+
+        /* Yellow tint blob */
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 620px;
+            height: 620px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(242,240,181,0.4), transparent 70%);
+            filter: blur(90px);
+            bottom: -120px;
+            right: -80px;
+            z-index: 0;
+        }
+
+        .hero-bg {
+            display: none;
+        }
+
+        .hero-circle-1 {
+            display: none;
+        }
+
+        .hero-circle-2 {
+            display: none;
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 8rem 1rem;
+            text-align: center;
+            color: var(--text-dark);
+            z-index: 2;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent-soft);
+            border: 1px solid rgba(34,197,94,0.22);
+            border-radius: 9999px;
+            padding: 0.375rem 1rem;
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.3); }
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -1.5px;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .highlight {
+            background: linear-gradient(90deg, #16a34a, #22c55e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: var(--text-mid);
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+        }
+
+        .btn-hero {
+            padding: 13px 28px;
+            border-radius: 11px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-hero-primary {
+            background: white;
+            color: var(--accent);
+            box-shadow: 0 6px 20px rgba(34,197,94,0.38);
+            border: none;
+        }
+
+        .btn-hero-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(34,197,94,0.5);
+        }
+
+        .btn-hero-secondary {
+            border: 1.5px solid rgba(0,0,0,0.1);
+            color: var(--text-dark);
+            backdrop-filter: blur(6px);
+            background: rgba(255,255,255,0.7);
+        }
+
+        .btn-hero-secondary:hover {
+            background: rgba(255,255,255,0.95);
+            transform: translateY(-4px);
+        }
+
+        .hero-stats {
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 500px;
+            margin: 4rem auto 0;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            padding-top: 2.5rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 1.875rem;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        .stat-label {
+            color: var(--text-mid);
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+
+        /* Ad Banner */
+        .ad-banner {
+            padding: 3rem 0;
+            background: rgba(255,255,255,0.35);
+            border-top: 1px solid rgba(255,255,255,0.5);
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+
+        .ad-banner-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .ad-card {
+            display: block;
+            width: 100%;
+            max-width: 700px;
+            height: 250px;
+            background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1.5px solid var(--card-border);
+            border-radius: 20px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.09), 0 1px 0 rgba(255,255,255,0.8) inset;
+            overflow: hidden;
+            position: relative;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .ad-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+        }
+
+        .ad-card-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23ffffff" fill-opacity="0.05"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
+            opacity: 0.4;
+        }
+
+        .ad-card-content {
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+            color: var(--text-dark);
+        }
+
+        .ad-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .ad-title {
+            font-size: 1.75rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .ad-subtitle {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .ad-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 11px;
+            font-weight: bold;
+            font-size: 0.875rem;
+            transition: all 0.2s;
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
+        }
+
+        .ad-card:hover .ad-cta {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 0.875rem;
+            font-weight: 600;
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(34,197,94,0.22);
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-divider {
+            width: 64px;
+            height: 4px;
+            background: var(--accent);
+            margin: 1rem auto;
+            border-radius: 9999px;
+        }
+
+        .section-description {
+            color: var(--text-mid);
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.125rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Category Grid */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .category-card {
+            padding: 1.5rem;
+            border-radius: 16px;
+            border: 1.5px solid;
+            transition: all 0.3s;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .category-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+        }
+
+        .category-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+            text-align: center;
+        }
+
+        .category-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+        .category-title {
+            font-size: 0.875rem;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        .tool-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .tool-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.65rem;
+            font-size: 1rem;
+        }
+
+        .checkmark {
+            color: var(--accent);
+            font-weight: bold;
+            margin-top: 2px;
+            flex-shrink: 0;
+            font-size: 1.1rem;
+        }
+
+        .tool-name {
+            color: var(--text-dark);
+            line-height: 1.5;
+            font-weight: 600;
+        }
+
+        /* Feature Cards */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            position: relative;
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid var(--card-border);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        .feature-card:hover {
+            border-color: rgba(34,197,94,0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transform: translateY(-8px);
+        }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            background: rgba(34,197,94,0.12);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.25rem;
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover .feature-icon {
+            background: rgba(34,197,94,0.20);
+        }
+
+        .feature-title {
+            font-weight: bold;
+            color: var(--text-dark);
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .feature-desc {
+            color: var(--text-mid);
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        /* Tool Cards */
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tool-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 16px;
+            padding: 1.5rem;
+            border: 1.5px solid var(--card-border);
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        .tool-card:hover {
+            border-color: rgba(34,197,94,0.35);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transform: translateY(-8px);
+        }
+
+        .tool-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(to bottom right, rgba(34,197,94,0.12), rgba(34,197,94,0.20));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 1.25rem;
+            transition: transform 0.3s;
+        }
+
+        .tool-card:hover .tool-icon {
+            transform: scale(1.1);
+        }
+
+        .tool-badge {
+            align-self: flex-start;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.625rem;
+            border-radius: 9999px;
+            margin-bottom: 0.75rem;
+        }
+
+        .tool-card-title {
+            font-size: 1.125rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .tool-tagline {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.875rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .tool-card-desc {
+            color: var(--text-mid);
+            font-size: 0.875rem;
+            line-height: 1.6;
+            flex: 1;
+        }
+
+        .tool-link {
+            margin-top: 1.25rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: gap 0.3s;
+        }
+
+        .tool-card:hover .tool-link {
+            gap: 0.75rem;
+        }
+
+        /* Lead Form CTA */
+        .lead-form-section {
+            padding: 2rem 0 1rem;
+        }
+
+        .lead-form-shell {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255,255,255,0.5);
+            border-radius: 28px;
+            padding: 2rem;
+            box-shadow: 0 18px 48px rgba(0,0,0,0.08);
+        }
+
+        .lead-form-copy {
+            max-width: 520px;
+        }
+
+        .lead-form-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.9rem;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .lead-form-title {
+            font-size: 2.25rem;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .lead-form-description {
+            color: var(--text-mid);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .lead-form-points {
+            list-style: none;
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .lead-form-points li {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Custom Form Styles */
+        .contact-form {
+            background: rgba(255,255,255,0.95);
+            border: 1px solid rgba(34,197,94,0.14);
+            border-radius: 22px;
+            padding: 2rem;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.5);
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .form-label .required {
+            color: #ef4444;
+            margin-left: 2px;
+        }
+
+        .form-input,
+        .form-textarea,
+        .form-select {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1.5px solid rgba(0,0,0,0.1);
+            border-radius: 11px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: all 0.2s;
+            background: white;
+            color: var(--text-dark);
+        }
+
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-soft);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-hint {
+            font-size: 0.8rem;
+            color: var(--text-mid);
+            margin-top: 0.35rem;
+        }
+
+        .form-error {
+            font-size: 0.8rem;
+            color: #ef4444;
+            margin-top: 0.35rem;
+            display: none;
+        }
+
+        .form-input.error,
+        .form-textarea.error,
+        .form-select.error {
+            border-color: #ef4444;
+        }
+
+        .form-input.error + .form-error,
+        .form-textarea.error + .form-error,
+        .form-select.error + .form-error {
+            display: block;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 0.9rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 11px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 4px 14px rgba(34,197,94,0.30);
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(34,197,94,0.40);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .form-message {
+            margin-top: 1rem;
+            padding: 0.875rem;
+            border-radius: 11px;
+            font-size: 0.9rem;
+            display: none;
+        }
+
+        .form-message.success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+            display: block;
+        }
+
+        .form-message.error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+            display: block;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            position: relative;
+            overflow: hidden;
+            background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .cta-content {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            text-align: center;
+            color: var(--text-dark);
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+
+        .cta-description {
+            color: var(--text-mid);
+            font-size: 1.125rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cta-note {
+            margin-top: 2rem;
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(26,26,46,0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: var(--text-light);
+            padding: 3rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand-text {
+            color: white;
+            font-weight: bold;
+            font-size: 1.125rem;
+        }
+
+        .footer-brand-text span {
+            color: #9ca3af;
+            font-weight: 500;
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        .footer-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--accent);
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: var(--accent-hover);
+        }
+
+        .footer-heading {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .footer-list {
+            list-style: none;
+        }
+
+        .footer-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-list a {
+            color: #9ca3af;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-list a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            padding-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            font-size: 0.75rem;
+        }
+
+        .footer-bottom a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--accent-hover);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+                line-height: 1.2;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-content {
+                padding: 3rem 1rem;
+            }
+
+            .hero::before,
+            .hero::after {
+                width: 400px;
+                height: 400px;
+            }
+
+            .navbar-container {
+                padding: 0 0.75rem;
+            }
+
+            .nav-buttons {
+                gap: 0.5rem;
+            }
+
+            .btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.875rem;
+            }
+
+            .ad-icon {
+                font-size: 3rem;
+            }
+
+            .ad-title {
+                font-size: 1.25rem;
+            }
+
+            .ad-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .lead-form-title {
+                font-size: 1.75rem;
+            }
+
+            .lead-form-section {
+                padding: 3rem 1rem;
+            }
+
+            .lead-form-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .form-group input,
+            .form-group textarea,
+            .form-group select {
+                font-size: 16px; /* Prevents zoom on iOS */
+                padding: 14px;
+            }
+
+            .btn-submit {
+                padding: 16px;
+                font-size: 16px;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            section {
+                padding: 3rem 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .section-subtitle {
+                font-size: 1rem;
+            }
+        }
+
+        @media (min-width: 640px) {
+            .logo-text {
+                font-size: 1.125rem;
+            }
+
+            .logo-circle {
+                width: 32px;
+                height: 32px;
+                font-size: 0.875rem;
+            }
+
+            .btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.875rem;
+            }
+
+            h1 {
+                font-size: 3.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: row;
+            }
+
+            .btn-hero {
+                width: auto;
+            }
+
+            .cta-buttons {
+                flex-direction: row;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .nav-buttons .btn-outline {
+                display: inline-block;
+            }
+
+            .lead-form-shell {
+                grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+                padding: 2.5rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            h1 {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="https://renlifeusashop.com" class="logo">
+                <div class="logo-circle">R</div>
+                <span class="logo-text">RenLife <span>AI</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#tools">Software</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="/RenLife-free-aiforms">Forms</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="https://wa.me/919891064101" class="btn btn-outline">Book Demo</a>
+                <a href="https://wa.me/919891064101" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Multiple Animated glow effects -->
+        <div class="hero-overlay"></div>
+        <div class="hero-overlay-2"></div>
+        <div class="hero-overlay-3"></div>
+        
+        <div class="hero-content">
+            <div class="badge">
+                <span class="pulse-dot"></span>
+                Trusted by 100+ small businesses
+            </div>
+
+            <h1>
+                RenLife AI CRM & Business Softwares<br>
+                <span class="highlight">Automate & Grow</span> Your Business
+            </h1>
+
+            <p>
+                From Voice Appointment Booking to Custom OAuth / OTP Authentication Software to business automation — everything you need to scale without hiring a big team. All our AI Softwares are fully Customizable as per your need. For Free Demo Please contact us.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
+                <a href="#featured" class="btn-hero btn-hero-secondary">Explore Software →</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-value">100+</div>
+                    <div class="stat-label">Businesses</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">50+</div>
+                    <div class="stat-label">AI Software</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Automation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <section class="ad-banner">
+        <div class="ad-banner-container">
+            <a href="https://wa.me/919891064101" target="_blank" rel="noopener noreferrer" class="ad-card">
+                <div class="ad-card-bg"></div>
+                <div class="ad-card-content">
+                    <div class="badge">
+                        <span class="pulse-dot"></span>
+                        FEATURED PARTNER
+                    </div>
+                    <div class="ad-icon">🤖</div>
+                    <h3 class="ad-title">Talk to RenLife AI Voice</h3>
+                    <p class="ad-subtitle">Appointment Booking & AI Support System</p>
+                    <div class="ad-cta">
+                        Try It Now
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section id="tools" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Complete Suite</span>
+                <h2 class="section-title">Complete Software Suite</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    From HR to Sales, Customer Support to Security — over 50+ AI-powered software across 8 major categories to run your entire business.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <!-- HR & Recruitment -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #eff6ff, #dbeafe); border-color: #dbeafe;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #dbeafe;">🧑‍💼</div>
+                        <h3 class="category-title">HR & Recruitment AI-Softwares</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Resume Parser</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Applicant Tracking System (ATS)</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">QR Code Attendance System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Employee Leave Management</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Payroll Automation</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Interview Screening</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Employee Onboarding Portal</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Timesheet Tracking</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Work From Home Monitoring Tool</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Employee Performance Review System</span></div>
+                    </div>
+                </div>
+
+                <!-- Project Management -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #fdf4ff, #fae8ff); border-color: #f3e8ff;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #f3e8ff;">📊</div>
+                        <h3 class="category-title">Project Management & Team Work SaaS</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Team Work Management Platform</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Task Management System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">HR KRA and KPI Tracking System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Project Dashboards</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Gantt Charts</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Sprint Planning</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Dependency Tracking</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Manager Evaluation</span></div>
+                    </div>
+                </div>
+
+                <!-- Sales & CRM -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #ecfdf5, #d1fae5); border-color: #d1fae5;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #d1fae5;">💼</div>
+                        <h3 class="category-title">Sales & CRM AI-Softwares</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Sales Pipeline Tracker</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Proposal & Quotation Generator</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Business Card Scanner CRM</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Caller & Follow-up System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Call Tracking CRM</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">WhatsApp Marketing Bot & CRM</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Cold Email Automation</span></div>
+                    </div>
+                </div>
+
+                <!-- Customer Support -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #fff7ed, #fed7aa); border-color: #fed7aa;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #fed7aa;">💬</div>
+                        <h3 class="category-title">Customer Support AI-Softwares</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Customer Support Chatbot</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Ticketing System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Live Chat Widget</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Customer Feedback System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Knowledge Base Builder</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Customer Satisfaction Survey Tool</span></div>
+                    </div>
+                </div>
+
+                <!-- Operations -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #ecfeff, #cffafe); border-color: #cffafe;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #cffafe;">⚙️</div>
+                        <h3 class="category-title">Operations AI-Softwares</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Invoice Generator</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Expense Management</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Inventory Management</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Vendor Management System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Purchase Order System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Contract Management Tool</span></div>
+                    </div>
+                </div>
+
+                <!-- Document & Automation -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #fff1f2, #fecdd3); border-color: #fecdd3;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #fecdd3;">📄</div>
+                        <h3 class="category-title">Document & Automation SaaS</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">AI Contract Generator</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Document OCR Parser</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Invoice OCR Reader</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Form Builder</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Auto Report Generator</span></div>
+                    </div>
+                </div>
+
+                <!-- Security & Compliance -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #fef2f2, #fecaca); border-color: #fecaca;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #fecaca;">🔒</div>
+                        <h3 class="category-title">Security & Compliance SaaS</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Website Vulnerability Scanner</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Fraud Detection System</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Password Manager for Teams</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Login Activity Monitoring</span></div>
+                    </div>
+                </div>
+
+                <!-- Developer Tools -->
+                <div class="category-card" style="background: linear-gradient(to bottom right, #f8fafc, #e2e8f0); border-color: #e2e8f0;">
+                    <div class="category-header">
+                        <div class="category-icon" style="background: #e2e8f0;">💻</div>
+                        <h3 class="category-title">Developer / Tech / For Corporate IT</h3>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Custom OAuth / OTP Authentication SaaS</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">API Rate Limiter SaaS</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Webhook Monitoring Tool</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">API Logging Dashboard</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Database Backup Automation</span></div>
+                        <div class="tool-item"><span class="checkmark">✓</span><span class="tool-name">Server Monitoring Dashboard</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section class="lead-form-section">
+        <div class="container">
+            <div class="lead-form-shell">
+                <div class="lead-form-copy">
+                    <span class="lead-form-kicker">Quick Enquiry Form</span>
+                    <h2 class="lead-form-title">Tell us what you need and we will suggest the right software stack.</h2>
+                    <p class="lead-form-description">
+                        Use this short form to share your business type, current workflow, and what you want to automate. We can then recommend the best RenLife AI setup for your team.
+                    </p>
+                    <ul class="lead-form-points">
+                        <li>✅ Custom CRM and automation recommendations</li>
+                        <li>✅ Faster demo scheduling with the right use case</li>
+                        <li>✅ Helps us reply with a more relevant proposal</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form">
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="email">Work Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <div class="form-hint">Please use your company email (Gmail, Yahoo, etc. not accepted)</div>
+                            <div class="form-error">Please use a work email address. Personal email providers are not accepted.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+1 (555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="company">Company Name</label>
+                            <input type="text" id="company" name="company" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="business_type">Business Type</label>
+                            <select id="business_type" name="business_type" class="form-select">
+                                <option value="">Select your business type</option>
+                                <option value="retail">Retail / E-commerce</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="education">Education</option>
+                                <option value="real-estate">Real Estate</option>
+                                <option value="hospitality">Hospitality</option>
+                                <option value="manufacturing">Manufacturing</option>
+                                <option value="consulting">Consulting / Services</option>
+                                <option value="technology">Technology / SaaS</option>
+                                <option value="finance">Finance / Insurance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">What do you want to automate? <span class="required">*</span></label>
+                            <textarea id="message" name="message" class="form-textarea" required placeholder="Tell us about your business needs and what you'd like to automate..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            Submit Enquiry
+                        </button>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" style="background: transparent;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Advantage</span>
+                <h2 class="section-title">Why Choose RenLife AI?</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    We're not just another SaaS — we're your business growth partner.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏪</div>
+                    <h3 class="feature-title">
+                        <span>✅</span>
+                        <span>Built for Small & Medium Businesses</span>
+                    </h3>
+                    <p class="feature-desc">
+                        Designed specifically for SMBs — no enterprise complexity, just the tools that actually move the needle for your business.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💲</div>
+                    <h3 class="feature-title">
+                        <span>✅</span>
+                        <span>Affordable Pricing</span>
+                    </h3>
+                    <p class="feature-desc">
+                        Pay only for what you use. No hidden fees, no long-term lock-ins. Flexible plans that grow with your business.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">
+                        <span>✅</span>
+                        <span>Easy Setup — No Tech Team Needed</span>
+                    </h3>
+                    <p class="feature-desc">
+                        Be up and running in minutes. Our intuitive onboarding means you don't need developers or IT staff to get started.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3 class="feature-title">
+                        <span>✅</span>
+                        <span>Multiple Integrated Modules in One Place</span>
+                    </h3>
+                    <p class="feature-desc">
+                        Stop juggling 10 different tools. RenLife AI brings marketing, automation, and HR into one seamless platform.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Tools -->
+    <section id="featured" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Spotlight</span>
+                <h2 class="section-title">Featured Software</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Our most-loved software across HR, Sales, Security, and Operations — proven to save time and grow revenue.
+                </p>
+            </div>
+
+            <div class="tool-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">🎙️</div>
+                    <span class="tool-badge" style="background: #fef3c7; color: #92400e;">Most Popular</span>
+                    <h3 class="tool-card-title">Voice Booking AI</h3>
+                    <p class="tool-tagline">Never Miss a Customer Call</p>
+                    <p class="tool-card-desc">AI-powered voice agent books appointments around the clock — even when your team is offline.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">📋</div>
+                    <span class="tool-badge" style="background: #dbeafe; color: #1e40af;">HR</span>
+                    <h3 class="tool-card-title">AI Resume Parser</h3>
+                    <p class="tool-tagline">Hire Faster with AI</p>
+                    <p class="tool-card-desc">Automatically extract, score, and shortlist resumes — slash your hiring time dramatically.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">💬</div>
+                    <span class="tool-badge" style="background: #d1fae5; color: #065f46;">Sales</span>
+                    <h3 class="tool-card-title">WhatsApp Marketing Bot & CRM</h3>
+                    <p class="tool-tagline">Send Offers Instantly</p>
+                    <p class="tool-card-desc">Reach customers directly on WhatsApp with automated promotions, deals, and CRM tracking.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">🤖</div>
+                    <span class="tool-badge" style="background: #f3e8ff; color: #6b21a8;">Support</span>
+                    <h3 class="tool-card-title">AI Customer Support Chatbot</h3>
+                    <p class="tool-tagline">Smart 24/7 Support</p>
+                    <p class="tool-card-desc">Intelligent chatbot handles customer queries instantly — reduce support load by 70%.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">🔐</div>
+                    <span class="tool-badge" style="background: #fecaca; color: #991b1b;">Security</span>
+                    <h3 class="tool-card-title">Custom OAuth / OTP Authentication</h3>
+                    <p class="tool-tagline">Enterprise-Grade Security</p>
+                    <p class="tool-card-desc">Secure login systems with customizable OAuth and OTP — perfect for SaaS applications.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">📊</div>
+                    <span class="tool-badge" style="background: #cffafe; color: #155e75;">Management</span>
+                    <h3 class="tool-card-title">Project Management & Team Work SaaS</h3>
+                    <p class="tool-tagline">Complete Team Collaboration</p>
+                    <p class="tool-card-desc">Comprehensive project management platform with task tracking, Gantt charts, and team collaboration tools.</p>
+                    <a href="#cta" class="tool-link">
+                        Try Free
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="cta" class="cta-section">
+        <div class="hero-bg"></div>
+        <div class="hero-circle-1"></div>
+        <div class="hero-circle-2"></div>
+        
+        <div class="cta-content">
+            <div class="badge">
+                🚀 Limited-Time Offer — First Month Free
+            </div>
+            <h2 class="cta-title">
+                Start Automating Your <span class="highlight">Business Today</span>
+            </h2>
+            <p class="cta-description">
+                Join 100+ small businesses already saving time and growing revenue with RenLife AI. No credit card required to get started.
+            </p>
+
+            <div class="cta-buttons">
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-primary">🚀 Start Free Trial</a>
+                <a href="https://wa.me/919891064101" class="btn-hero btn-hero-secondary">📅 Book a Demo</a>
+            </div>
+
+            <p class="cta-note">
+                No credit card required · Cancel anytime · Setup in minutes
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <div class="logo-circle">R</div>
+                        <span class="footer-brand-text">RenLife <span>AI</span></span>
+                    </div>
+                    <p class="footer-description">
+                        AI-powered software to automate and grow your business — built for small and medium teams.
+                    </p>
+                    <a href="https://renlifeusashop.com" class="footer-link">← Back to RenLife USA</a>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="#tools">Software</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#featured">Featured</a></li>
+                        <li><a href="https://wa.me/919891064101">Book Demo</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-list">
+                        <li><a href="mailto:hello@renlifeusashop.com">hello@renlifeusashop.com</a></li>
+                        <li><a href="https://renlifeusashop.com">renlifeusashop.com</a></li>
+                        <li>ai.renlifeusashop.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Renisma Global Private Limited. All rights reserved.</span>
+                <span>
+                    A subdomain of <a href="https://renlifeusashop.com">renlifeusashop.com</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Default Statcounter code for Sub Domain
+    https://ai.renlifeusashop.com/ -->
+    <script type="text/javascript">
+    var sc_project=13227318; 
+    var sc_invisible=1; 
+    var sc_security="7b4cbd3d"; 
+    </script>
+    <script type="text/javascript"
+    src="https://www.statcounter.com/counter/counter.js"
+    async></script>
+    <noscript><div class="statcounter"><a title="real time web
+    analytics" href="https://statcounter.com/"
+    target="_blank"><img class="statcounter"
+    src="https://c.statcounter.com/13227318/0/7b4cbd3d/1/"
+    alt="real time web analytics"
+    referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+    <!-- End of Statcounter Code -->
+
+    <!-- Form Submission Script -->
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            const formMessage = document.getElementById('formMessage');
+            const emailInput = document.getElementById('email');
+            
+            // Validate work email
+            const email = emailInput.value.toLowerCase().trim();
+            const blockedDomains = [
+                'gmail.com', 'yahoo.com', 'yahoo.co.in', 'hotmail.com', 
+                'outlook.com', 'live.com', 'aol.com', 'icloud.com',
+                'mail.com', 'protonmail.com', 'zoho.com', 'yandex.com',
+                'gmx.com', 'inbox.com', 'rediffmail.com'
+            ];
+            
+            const emailDomain = email.split('@')[1];
+            if (blockedDomains.includes(emailDomain)) {
+                emailInput.classList.add('error');
+                return;
+            } else {
+                emailInput.classList.remove('error');
+            }
+            
+            // Disable button and show loading state
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+            formMessage.className = 'form-message';
+            formMessage.textContent = '';
+            
+            // Prepare form data
+            const formData = new FormData(this);
+            
+            try {
+                const response = await fetch('/submit-form', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (response.ok) {
+                    // Success
+                    formMessage.className = 'form-message success';
+                    formMessage.textContent = result.message || 'Thank you! We\'ll get back to you shortly.';
+                    this.reset();
+                    
+                    // Trigger Google Ads conversion
+                    if (result.trigger_conversion && typeof gtag === 'function') {
+                        gtag('event', 'conversion', {
+                            'send_to': 'AW-10790336991/s7DDCKiXuKkcEN_znZko'
+                        });
+                    }
+                } else {
+                    // Error
+                    formMessage.className = 'form-message error';
+                    formMessage.textContent = result.detail || 'Something went wrong. Please try again.';
+                }
+            } catch (error) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = 'Network error. Please check your connection and try again.';
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Enquiry';
+            }
+        });
+        
+        // Clear error on email input change
+        document.getElementById('email').addEventListener('input', function() {
+            this.classList.remove('error');
+        });
+    </script>
+</body>
+</html>
