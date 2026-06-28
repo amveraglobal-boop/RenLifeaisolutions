@@ -72,6 +72,59 @@ async def free_forms_page(request: Request):
     return templates.TemplateResponse("forms.html", {"request": request})
 
 
+@app.get("/ai-for-hr", response_class=HTMLResponse)
+async def ai_for_hr_page(request: Request):
+    """Serve the AI HR Resume Parser product page"""
+    return templates.TemplateResponse("ai-for-hr.html", {"request": request})
+
+
+@app.get("/taskmanager", response_class=HTMLResponse)
+async def taskmanager_page(request: Request):
+    """Serve the TaskPulse (Task Manager) Google Ads landing page"""
+    return templates.TemplateResponse("taskmanager.html", {"request": request})
+
+
+@app.post("/taskmanager/submit")
+async def taskmanager_submit(
+    name: str = Form(...),
+    email: str = Form(...),
+    phone: str = Form(None),
+    company: str = Form(None),
+    business_type: str = Form(None),
+    message: str = Form(...)
+):
+    """Handle TaskPulse 60-day free trial sign-up form submissions.
+
+    Validates a work email, stores the lead in the shared SQLite leads table,
+    and signals the frontend to fire a Google Ads conversion event.
+    """
+    if not is_work_email(email):
+        raise HTTPException(
+            status_code=400,
+            detail="Please use your work email address. Gmail, Yahoo, and other free email providers are not accepted."
+        )
+
+    try:
+        conn = sqlite3.connect(DB_PATH)
+        cursor = conn.cursor()
+        cursor.execute("""
+            INSERT INTO leads (name, email, phone, company, business_type, message)
+            VALUES (?, ?, ?, ?, ?, ?)
+        """, (name, email, phone, company, business_type, message))
+        conn.commit()
+        lead_id = cursor.lastrowid
+        conn.close()
+
+        return JSONResponse({
+            "success": True,
+            "message": "Thank you! We'll set up your 60-day free trial within 24 hours.",
+            "lead_id": lead_id,
+            "trigger_conversion": True
+        })
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error saving form: {str(e)}")
+
+
 @app.post("/submit-form")
 async def submit_form(
     name: str = Form(...),

@@ -372,6 +372,164 @@
             margin-top: 0.25rem;
         }
 
+        /* AI for HR Promo Banner */
+        .hr-promo {
+            padding: 3rem 0;
+        }
+
+        .hr-promo-card {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(34,197,94,0.12), rgba(22,163,74,0.18));
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1.5px solid rgba(34,197,94,0.25);
+            border-radius: 22px;
+            box-shadow: 0 12px 40px rgba(34,197,94,0.12), 0 1px 0 rgba(255,255,255,0.8) inset;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: all 0.3s;
+        }
+
+        .hr-promo-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 60px rgba(34,197,94,0.22);
+            border-color: rgba(34,197,94,0.4);
+        }
+
+        .hr-promo-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%2322c55e" fill-opacity="0.04"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
+            opacity: 0.6;
+        }
+
+        .hr-promo-content {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .hr-promo-left {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .hr-promo-badge {
+            position: absolute;
+            top: 1.25rem;
+            left: 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.25rem 0.7rem;
+            border-radius: 9999px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(34,197,94,0.35);
+        }
+
+        .hr-promo-icon {
+            width: 64px;
+            height: 64px;
+            background: white;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            margin-top: 1.5rem;
+        }
+
+        .hr-promo-text {
+            margin-top: 1.5rem;
+        }
+
+        .hr-promo-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .hr-promo-tagline {
+            font-size: 0.95rem;
+            color: var(--text-mid);
+            font-weight: 500;
+        }
+
+        .hr-promo-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .hr-promo-trial {
+            background: linear-gradient(90deg, #16a34a, #22c55e);
+            color: white;
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            box-shadow: 0 6px 18px rgba(34,197,94,0.3);
+            white-space: nowrap;
+        }
+
+        .hr-promo-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: white;
+            color: var(--accent);
+            padding: 0.75rem 1.5rem;
+            border-radius: 11px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+            transition: all 0.2s;
+        }
+
+        .hr-promo-card:hover .hr-promo-cta {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .hr-promo-content {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1.5rem;
+            }
+
+            .hr-promo-right {
+                align-items: flex-start;
+                width: 100%;
+            }
+
+            .hr-promo-trial {
+                font-size: 0.72rem;
+            }
+
+            .hr-promo-title {
+                font-size: 1.25rem;
+            }
+        }
+
         /* Ad Banner */
         .ad-banner {
             padding: 3rem 0;
@@ -1232,6 +1390,7 @@
                 <li><a href="#why-us">Why Us</a></li>
                 <li><a href="#featured">Featured</a></li>
                 <li><a href="/RenLife-free-aiforms">Forms</a></li>
+                <li><a href="/taskmanager">Task Manager</a></li>
             </ul>
             <div class="nav-buttons">
                 <a href="https://wa.me/919891064101" class="btn btn-outline">Book Demo</a>
@@ -1281,6 +1440,68 @@
                     <div class="stat-label">Automation</div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- AI for HR Promo Banner -->
+    <section class="hr-promo">
+        <div class="container">
+            <a href="/ai-for-hr" class="hr-promo-card">
+                <div class="hr-promo-bg"></div>
+                <div class="hr-promo-content">
+                    <div class="hr-promo-left">
+                        <div class="hr-promo-badge">
+                            <span class="pulse-dot"></span>
+                            NEW AI TOOL
+                        </div>
+                        <div class="hr-promo-icon">🧑‍💼</div>
+                        <div class="hr-promo-text">
+                            <h3 class="hr-promo-title">AI HR Resume Parser</h3>
+                            <p class="hr-promo-tagline">Analyze & rank resumes with AI — Desktop App</p>
+                        </div>
+                    </div>
+                    <div class="hr-promo-right">
+                        <div class="hr-promo-trial">🎉 TRY FREE FOR 30 DAYS OR 1000 RESUMES</div>
+                        <span class="hr-promo-cta">
+                            Explore Tool
+                            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- TaskPulse (Task Manager) Promo Banner -->
+    <section class="hr-promo">
+        <div class="container">
+            <a href="/taskmanager" class="hr-promo-card">
+                <div class="hr-promo-bg"></div>
+                <div class="hr-promo-content">
+                    <div class="hr-promo-left">
+                        <div class="hr-promo-badge">
+                            <span class="pulse-dot"></span>
+                            NEW PRODUCT
+                        </div>
+                        <div class="hr-promo-icon">📊</div>
+                        <div class="hr-promo-text">
+                            <h3 class="hr-promo-title">TaskPulse — Team Task, KPI &amp; KRA Tracking</h3>
+                            <p class="hr-promo-tagline">Assigned vs. Completed Monthly KPI Reports — Web App</p>
+                        </div>
+                    </div>
+                    <div class="hr-promo-right">
+                        <div class="hr-promo-trial">🎉 TRY FREE FOR 60 DAYS — NO CREDIT CARD</div>
+                        <span class="hr-promo-cta">
+                            Explore Tool
+                            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </a>
         </div>
     </section>
 
