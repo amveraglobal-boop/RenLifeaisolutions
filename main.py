@@ -80,7 +80,7 @@ async def ai_for_hr_page(request: Request):
 
 @app.get("/taskmanager", response_class=HTMLResponse)
 async def taskmanager_page(request: Request):
-    """Serve the TaskPulse (Task Manager) Google Ads landing page"""
+    """Serve the TaskManager (Task Manager) Google Ads landing page"""
     return templates.TemplateResponse("taskmanager.html", {"request": request})
 
 
@@ -93,7 +93,7 @@ async def taskmanager_submit(
     business_type: str = Form(None),
     message: str = Form(...)
 ):
-    """Handle TaskPulse 60-day free trial sign-up form submissions.
+    """Handle TaskManager 60-day free trial sign-up form submissions.
 
     Validates a work email, stores the lead in the shared SQLite leads table,
     and signals the frontend to fire a Google Ads conversion event.
