@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Receptionist — AI Voice Appointment & Customer Support | 60 Days Free Trial</title>
+  <meta name="description" content="AI Receptionist is the AI voice assistant that books appointments and answers support questions using Conversational AI powered by Gemini. Works via website and India or USA based inbound dedicated phone number. Custom database and dashboard provided. Pricing starts from INR 2000 per month for India Business & 29 USD pm for USA, UK and Global Customers.">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10790336991"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-10790336991');
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-0: #070B1E;
+      --bg-1: #0E1430;
+      --bg-2: #141B3F;
+      --surface: rgba(255,255,255,0.04);
+      --surface-2: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.10);
+      --border-strong: rgba(255,255,255,0.18);
+      --text: #F4F6FF;
+      --text-mid: #AEB6D6;
+      --text-dim: #7A83A8;
+      --violet: #7C5CFF;
+      --violet-2: #9B7BFF;
+      --cyan: #2DE2E6;
+      --cyan-2: #5FF0F3;
+      --pink: #FF5C8A;
+      --green: #2BE88A;
+      --amber: #FFB547;
+      --grad-hero: radial-gradient(1200px 600px at 80% -10%, rgba(124,92,255,0.35), transparent 60%),
+             radial-gradient(900px 500px at 0% 10%, rgba(45,226,230,0.18), transparent 55%);
+      --shadow-lg: 0 30px 80px rgba(0,0,0,0.45);
+      --radius: 18px;
+    }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg-0);
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, svg { display: block; max-width: 100%; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(7,11,30,0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--violet), var(--cyan));
+      display: grid; place-items: center;
+      box-shadow: 0 8px 24px rgba(124,92,255,0.45);
+    }
+    .brand-mark svg { width: 20px; height: 20px; }
+    .nav-links { display: flex; align-items: center; gap: 2rem; }
+    .nav-links a { color: var(--text-mid); font-size: 0.95rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 0.6rem 1.1rem; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
+      background: linear-gradient(135deg, var(--violet), var(--violet-2));
+      box-shadow: 0 8px 24px rgba(124,92,255,0.35);
+      transition: transform .15s ease, box-shadow .2s;
+    }
+    .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 12px 30px rgba(124,92,255,0.5); }
+    @media (max-width: 860px) { .nav-links { display: none; } }
+
+    /* ===== Buttons ===== */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 0.95rem 1.6rem; border-radius: 12px; font-weight: 700; font-size: 1rem;
+      cursor: pointer; border: none; transition: transform .15s ease, box-shadow .2s, background .2s;
+      text-align: center;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--violet), var(--violet-2));
+      color: #fff;
+      box-shadow: 0 14px 36px rgba(124,92,255,0.4);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 48px rgba(124,92,255,0.55); }
+    .btn-ghost {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border-strong);
+    }
+    .btn-ghost:hover { background: var(--surface-2); transform: translateY(-2px); }
+    .btn-block { width: 100%; }
+
+    /* ===== Hero ===== */
+    .hero {
+      position: relative; padding: 9rem 0 5rem; overflow: hidden;
+      background: var(--grad-hero), linear-gradient(180deg, var(--bg-1), var(--bg-0));
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center;
+    }
+    @media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.45rem 0.9rem; border-radius: 999px;
+      background: linear-gradient(135deg, rgba(124,92,255,0.18), rgba(45,226,230,0.12));
+      border: 1px solid rgba(124,92,255,0.35);
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em;
+      color: var(--cyan-2);
+      box-shadow: 0 0 0 4px rgba(124,92,255,0.06);
+    }
+    .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; letter-spacing: -0.03em;
+      font-weight: 850; margin: 1.2rem 0 1rem;
+    }
+    .hero h1 .grad {
+      background: linear-gradient(120deg, var(--violet-2), var(--cyan));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p.lead {
+      font-size: 1.15rem; color: var(--text-mid); max-width: 560px; margin-bottom: 1.6rem;
+    }
+    .hero-trust { display: flex; align-items: center; gap: 1.2rem; margin-top: 1.4rem; flex-wrap: wrap; }
+    .avatars { display: flex; }
+    .avatars span {
+      width: 34px; height: 34px; border-radius: 50%; margin-left: -10px;
+      border: 2px solid var(--bg-0);
+      background: linear-gradient(135deg, var(--violet), var(--cyan));
+      display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; color: #fff;
+    }
+    .avatars span:first-child { margin-left: 0; }
+    .hero-trust small { color: var(--text-dim); font-size: 0.85rem; }
+    .stars { color: var(--amber); letter-spacing: 1px; }
+
+    /* ===== Hero Visual (Conversation Mockup) ===== */
+    .hero-visual { position: relative; perspective: 1600px; }
+    .mockup {
+      position: relative; transform: rotateY(-14deg) rotateX(6deg);
+      transform-style: preserve-3d;
+      transition: transform .6s ease;
+      animation: floaty 6s ease-in-out infinite;
+    }
+    @keyframes floaty { 0%,100% { transform: rotateY(-14deg) rotateX(6deg) translateY(0); } 50% { transform: rotateY(-12deg) rotateX(5deg) translateY(-10px); } }
+    .mockup-card {
+      background: linear-gradient(180deg, rgba(20,27,63,0.95), rgba(14,20,48,0.95));
+      border: 1px solid var(--border-strong);
+      border-radius: 20px; padding: 1.4rem;
+      box-shadow: var(--shadow-lg);
+    }
+    .mockup-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.1rem; }
+    .mockup-head .dots { display: flex; gap: 6px; }
+    .mockup-head .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+    .mockup-head .dots i:nth-child(1) { background: #FF5F57; }
+    .mockup-head .dots i:nth-child(2) { background: #FEBC2E; }
+    .mockup-head .dots i:nth-child(3) { background: #28C840; }
+    .mockup-title { font-size: 0.8rem; color: var(--text-dim); font-weight: 600; }
+
+    .call-row { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; }
+    .call-avatar {
+      width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--violet), var(--cyan));
+      display: grid; place-items: center;
+      box-shadow: 0 6px 18px rgba(124,92,255,0.4);
+    }
+    .call-avatar svg { width: 18px; height: 18px; }
+    .call-meta .who { font-size: 0.85rem; font-weight: 700; }
+    .call-meta .st { font-size: 0.72rem; color: var(--text-dim); display: flex; align-items: center; gap: 0.35rem; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); animation: pulse 1.6s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.25); } }
+
+    .chat-bubbles { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1rem; }
+    .bubble {
+      max-width: 82%; padding: 0.7rem 0.95rem; border-radius: 14px;
+      font-size: 0.85rem; line-height: 1.45;
+    }
+    .bubble.user {
+      align-self: flex-end; text-align: right;
+      background: linear-gradient(135deg, var(--violet), var(--violet-2));
+      color: #fff; border-bottom-right-radius: 4px;
+    }
+    .bubble.ai {
+      align-self: flex-start;
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text-mid); border-bottom-left-radius: 4px;
+    }
+
+    .booked-card {
+      display: flex; align-items: center; gap: 0.7rem; padding: 0.8rem;
+      background: rgba(43,232,138,0.10); border: 1px solid rgba(43,232,138,0.35);
+      border-radius: 12px;
+    }
+    .booked-card .ic { width: 32px; height: 32px; border-radius: 8px; background: rgba(43,232,138,0.18); color: var(--green); display: grid; place-items: center; flex-shrink: 0; }
+    .booked-card .ic svg { width: 16px; height: 16px; }
+    .booked-card .b-t { font-size: 0.82rem; font-weight: 700; color: var(--green); }
+    .booked-card .b-d { font-size: 0.72rem; color: var(--text-mid); }
+
+    .floating-chip {
+      position: absolute; padding: 0.6rem 0.85rem; border-radius: 12px;
+      background: rgba(14,20,48,0.92); border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-lg); font-size: 0.8rem; font-weight: 600;
+      display: flex; align-items: center; gap: 0.5rem;
+      animation: floaty2 5s ease-in-out infinite;
+    }
+    @keyframes floaty2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .chip-1 { top: -18px; right: -10px; }
+    .chip-2 { bottom: -16px; left: -20px; animation-delay: 1.5s; }
+    .floating-chip .ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; }
+    .ic.green { background: rgba(43,232,138,0.15); color: var(--green); }
+    .ic.violet { background: rgba(124,92,255,0.18); color: var(--violet-2); }
+
+    /* ===== Lead Form (shared) ===== */
+    .lead-form {
+      background: linear-gradient(180deg, rgba(20,27,63,0.85), rgba(14,20,48,0.85));
+      border: 1px solid var(--border-strong);
+      border-radius: 20px; padding: 1.6rem;
+      box-shadow: var(--shadow-lg);
+      backdrop-filter: blur(10px);
+    }
+    .lead-form h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 0.3rem; }
+    .lead-form .sub { font-size: 0.85rem; color: var(--text-dim); margin-bottom: 1.1rem; }
+    .field { margin-bottom: 0.8rem; }
+    .field label { display: block; font-size: 0.78rem; color: var(--text-mid); margin-bottom: 0.35rem; font-weight: 600; }
+    .field input, .field select {
+      width: 100%; padding: 0.8rem 0.9rem; border-radius: 10px;
+      background: rgba(7,11,30,0.6); border: 1px solid var(--border);
+      color: var(--text); font-size: 0.95rem; font-family: inherit;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .field input::placeholder { color: var(--text-dim); }
+    .field input:focus, .field select:focus {
+      outline: none; border-color: var(--violet);
+      box-shadow: 0 0 0 3px rgba(124,92,255,0.25);
+    }
+    .field input.error { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(255,92,138,0.18); }
+    .form-note { font-size: 0.72rem; color: var(--text-dim); margin-top: 0.6rem; text-align: center; }
+    .form-note svg { width: 12px; height: 12px; vertical-align: middle; margin-right: 4px; }
+    .form-divider { display: flex; align-items: center; gap: 0.8rem; margin: 1rem 0 0.8rem; color: var(--text-dim); font-size: 0.8rem; }
+    .form-divider::before, .form-divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    .form-message { margin-top: 0.8rem; font-size: 0.88rem; padding: 0.7rem 0.9rem; border-radius: 10px; display: none; }
+    .form-message.success { display: block; background: rgba(43,232,138,0.12); border: 1px solid rgba(43,232,138,0.35); color: var(--green); }
+    .form-message.error { display: block; background: rgba(255,92,138,0.12); border: 1px solid rgba(255,92,138,0.35); color: var(--pink); }
+
+    /* ===== Sections ===== */
+    section { padding: 5.5rem 0; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 3rem; }
+    .eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--cyan-2); margin-bottom: 0.8rem;
+    }
+    .section-head h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); letter-spacing: -0.02em; font-weight: 850; line-height: 1.15; }
+    .section-head p { color: var(--text-mid); margin-top: 0.8rem; font-size: 1.05rem; }
+
+    /* ===== Features ===== */
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+    @media (max-width: 900px) { .features-grid { grid-template-columns: 1fr; } }
+    .feature-card {
+      background: linear-gradient(180deg, var(--surface), rgba(255,255,255,0.02));
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 1.8rem;
+      transition: transform .25s ease, border-color .25s, box-shadow .25s;
+      position: relative; overflow: hidden;
+    }
+    .feature-card::before {
+      content: ""; position: absolute; inset: 0; border-radius: var(--radius);
+      background: radial-gradient(400px 200px at 100% 0%, rgba(124,92,255,0.12), transparent 60%);
+      opacity: 0; transition: opacity .3s;
+    }
+    .feature-card:hover { transform: translateY(-6px); border-color: var(--border-strong); box-shadow: var(--shadow-lg); }
+    .feature-card:hover::before { opacity: 1; }
+    .feature-icon {
+      width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 1.1rem;
+      background: linear-gradient(135deg, rgba(124,92,255,0.2), rgba(45,226,230,0.12));
+      border: 1px solid var(--border-strong);
+    }
+    .feature-icon svg { width: 26px; height: 26px; }
+    .feature-card h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .feature-card p { color: var(--text-mid); font-size: 0.96rem; }
+    .feature-list { list-style: none; margin-top: 1rem; }
+    .feature-list li { font-size: 0.88rem; color: var(--text-mid); padding: 0.3rem 0 0.3rem 1.5rem; position: relative; }
+    .feature-list li::before {
+      content: ""; position: absolute; left: 0; top: 0.7rem; width: 16px; height: 16px;
+      background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232DE2E6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>") center/contain no-repeat;
+    }
+
+    /* ===== How It Works ===== */
+    .spotlight {
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-0));
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .spotlight-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: center; }
+    @media (max-width: 980px) { .spotlight-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+    .spotlight h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 850; letter-spacing: -0.02em; line-height: 1.15; }
+    .spotlight .lead { color: var(--text-mid); margin: 1rem 0 1.4rem; font-size: 1.05rem; }
+    .spotlight-points { list-style: none; }
+    .spotlight-points li { display: flex; gap: 0.8rem; padding: 0.7rem 0; border-bottom: 1px dashed var(--border); }
+    .spotlight-points li:last-child { border-bottom: none; }
+    .spotlight-points .num {
+      width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--violet), var(--cyan));
+      display: grid; place-items: center; font-weight: 800; font-size: 0.85rem; color: #fff;
+    }
+    .spotlight-points strong { display: block; font-size: 0.98rem; }
+    .spotlight-points span { color: var(--text-dim); font-size: 0.85rem; }
+
+    .dashboard-preview {
+      background: linear-gradient(180deg, rgba(20,27,63,0.95), rgba(14,20,48,0.95));
+      border: 1px solid var(--border-strong); border-radius: 20px; padding: 1.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+    .dp-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.2rem; }
+    .dp-head .title { font-weight: 800; font-size: 1rem; }
+    .dp-head .pill { font-size: 0.72rem; padding: 0.3rem 0.7rem; border-radius: 999px; background: rgba(43,232,138,0.14); color: var(--green); border: 1px solid rgba(43,232,138,0.3); font-weight: 700; }
+    .dp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin-bottom: 1.3rem; }
+    @media (max-width: 560px) { .dp-stats { grid-template-columns: repeat(2, 1fr); } }
+    .dp-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.8rem; }
+    .dp-stat .v { font-size: 1.3rem; font-weight: 850; }
+    .dp-stat .l { font-size: 0.7rem; color: var(--text-dim); }
+    .dp-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    .dp-table th { text-align: left; color: var(--text-dim); font-weight: 600; padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--border); }
+    .dp-table td { padding: 0.55rem 0.4rem; border-bottom: 1px solid var(--border); color: var(--text-mid); }
+    .dp-table tr:last-child td { border-bottom: none; }
+    .progress { height: 7px; border-radius: 4px; background: rgba(255,255,255,0.08); overflow: hidden; min-width: 80px; }
+    .progress i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--violet), var(--cyan)); }
+    .tag { font-size: 0.68rem; padding: 0.15rem 0.5rem; border-radius: 6px; font-weight: 700; }
+    .tag.done { background: rgba(43,232,138,0.15); color: var(--green); }
+    .tag.partial { background: rgba(255,181,71,0.15); color: var(--amber); }
+    .tag.overdue { background: rgba(255,92,138,0.15); color: var(--pink); }
+
+    /* ===== Benefits ===== */
+    .benefits-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+    @media (max-width: 760px) { .benefits-grid { grid-template-columns: 1fr; } }
+    .benefit {
+      display: flex; gap: 1rem; padding: 1.5rem; border-radius: var(--radius);
+      background: var(--surface); border: 1px solid var(--border);
+      transition: border-color .25s, transform .25s;
+    }
+    .benefit:hover { border-color: var(--border-strong); transform: translateY(-3px); }
+    .benefit .b-ic { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; background: linear-gradient(135deg, rgba(124,92,255,0.2), rgba(45,226,230,0.12)); border: 1px solid var(--border-strong); }
+    .benefit .b-ic svg { width: 22px; height: 22px; }
+    .benefit h4 { font-size: 1.05rem; font-weight: 800; margin-bottom: 0.25rem; }
+    .benefit p { color: var(--text-mid); font-size: 0.9rem; }
+
+    /* ===== Stats band ===== */
+    .stats-band { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; padding: 3rem 0; }
+    @media (max-width: 760px) { .stats-band { grid-template-columns: repeat(2, 1fr); } }
+    .stat-item { text-align: center; }
+    .stat-item .num { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 850; background: linear-gradient(120deg, var(--violet-2), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .stat-item .lbl { color: var(--text-dim); font-size: 0.88rem; margin-top: 0.3rem; }
+
+    /* ===== Pricing ===== */
+    .pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+    @media (max-width: 760px) { .pricing-grid { grid-template-columns: 1fr; } }
+    .price-card {
+      background: linear-gradient(180deg, var(--surface), rgba(255,255,255,0.02));
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem;
+      text-align: center; transition: transform .25s ease, border-color .25s, box-shadow .25s;
+      position: relative; overflow: hidden;
+    }
+    .price-card:hover { transform: translateY(-6px); border-color: var(--border-strong); box-shadow: var(--shadow-lg); }
+    .price-card.featured {
+      border-color: rgba(124,92,255,0.5);
+      background: linear-gradient(180deg, rgba(124,92,255,0.12), rgba(45,226,230,0.06));
+    }
+    .price-card .p-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan-2); }
+    .price-card .p-amt { font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 850; margin: 0.5rem 0 0.2rem; }
+    .price-card .p-per { font-size: 0.85rem; color: var(--text-dim); }
+    .price-card .p-desc { color: var(--text-mid); font-size: 0.92rem; margin: 1rem 0; }
+
+    /* ===== Final CTA ===== */
+    .final-cta {
+      position: relative; overflow: hidden;
+      background: radial-gradient(800px 400px at 50% 0%, rgba(124,92,255,0.3), transparent 60%), var(--bg-1);
+      border-top: 1px solid var(--border);
+    }
+    .final-cta-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+    @media (max-width: 980px) { .final-cta-inner { grid-template-columns: 1fr; } }
+    .final-cta h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); font-weight: 850; letter-spacing: -0.02em; line-height: 1.12; }
+    .final-cta .lead { color: var(--text-mid); margin: 1rem 0 1.6rem; font-size: 1.08rem; }
+    .check-list { list-style: none; margin-bottom: 1.6rem; }
+    .check-list li { display: flex; align-items: center; gap: 0.6rem; padding: 0.35rem 0; color: var(--text-mid); font-size: 0.95rem; }
+    .check-list svg { width: 18px; height: 18px; color: var(--green); flex-shrink: 0; }
+
+    /* ===== Footer ===== */
+    footer { padding: 2.5rem 0; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 0.85rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+
+    /* ===== Reveal animation ===== */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; }
+      .mockup, .floating-chip { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.72-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        AI Receptionist
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <a href="#trial" class="nav-cta">Start Free Trial</a>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot"></span> AI-Powered · Powered by Gemini</span>
+        <h1>Never miss another call. <span class="grad">Your AI Receptionist</span> books it for you.</h1>
+        <p class="lead">AI Receptionist is an AI voice assistant that books appointments and answers support questions using Conversational AI with the built-in Gemini model. Works on your website and on India or USA based inbound dedicated phone numbers.</p>
+        <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
+          <a href="#trial" class="btn btn-primary">Start Free Trial</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works →</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <span>CL</span><span>RS</span><span>MK</span><span>AP</span>
+          </div>
+          <div>
+            <div class="stars">★★★★★</div>
+            <small>Trusted by growing clinics, salons &amp; service businesses</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="mockup">
+          <div class="mockup-card">
+            <div class="mockup-head">
+              <div class="dots"><i></i><i></i><i></i></div>
+              <div class="mockup-title">Inbound Call · +1 (555) 012-3456</div>
+            </div>
+            <div class="call-row">
+              <div class="call-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.72-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="call-meta">
+                <div class="who">Sarah M.</div>
+                <div class="st"><span class="pulse-dot"></span> Live conversation · AI Receptionist</div>
+              </div>
+            </div>
+            <div class="chat-bubbles">
+              <div class="bubble ai">Hello Sarah! I'm your AI Receptionist. I can book an appointment or answer any question. How can I help?</div>
+              <div class="bubble user">Hi! I'd like to book a consultation for Thursday at 3pm.</div>
+              <div class="bubble ai">Great — I've checked availability. Thursday 3:00 PM is open. Should I book it for you?</div>
+              <div class="bubble user">Yes please!</div>
+            </div>
+            <div class="booked-card">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <div>
+                <div class="b-t">Appointment booked</div>
+                <div class="b-d">Consultation · Thu 3:00 PM · Notified via SMS + Dashboard</div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-chip chip-1">
+            <span class="ic green"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+            Appointment booked
+          </div>
+          <div class="floating-chip chip-2">
+            <span class="ic violet"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span>
+            Custom DB + Dashboard
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Stats band ===== -->
+  <section style="padding:2rem 0;">
+    <div class="container">
+      <div class="stats-band">
+        <div class="stat-item reveal"><div class="num">24/7</div><div class="lbl">Always-on receptionist</div></div>
+        <div class="stat-item reveal"><div class="num">2</div><div class="lbl">Channels — Website + Phone</div></div>
+        <div class="stat-item reveal"><div class="num">100%</div><div class="lbl">Conversations recorded</div></div>
+        <div class="stat-item reveal"><div class="num">1</div><div class="lbl">Custom dashboard for you</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Core Features ===== -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Core Features</span>
+        <h2>Everything your customers need — answered instantly.</h2>
+        <p>A pre-configured AI agent handles all voice and AI processing, so you never miss a booking or a question.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#9B7BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2v-1a5 5 0 0 0-5-5h-1V4.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 4 0"/><path d="M4 9a2 2 0 0 1 2-2"/></svg>
+          </div>
+          <h3>Conversational AI using Gemini</h3>
+          <p>Natural, human-like conversations powered by Google's Gemini model — understood over voice and text.</p>
+          <ul class="feature-list">
+            <li>AI-powered conversations using Gemini</li>
+            <li>Appointment booking through natural dialogue</li>
+            <li>Understands context, availability &amp; queries</li>
+          </ul>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2DE2E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Book Appointments &amp; Answer Support</h3>
+          <p>The agent books appointments and answers support questions on your behalf — around the clock.</p>
+          <ul class="feature-list">
+            <li>Can Book Appointments and Answer Support Questions</li>
+            <li>Real-time availability &amp; confirmation</li>
+            <li>Follow-up reminders handled automatically</li>
+          </ul>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#9B7BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.72-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Website + Dedicated Phone Number</h3>
+          <p>Talk to customers on your website and on a dedicated inbound number for India or the USA.</p>
+          <ul class="feature-list">
+            <li>Works via Website and India or USA based Inbound dedicated Phone Number</li>
+            <li>Pre-configured agent handles all voice and AI processing</li>
+            <li>No hardware — fully managed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How It Works ===== -->
+  <section id="how-it-works" class="spotlight">
+    <div class="container spotlight-grid">
+      <div class="reveal">
+        <span class="eyebrow">How It Works</span>
+        <h2>From "missed call" to "booked &amp; notified" — automatically.</h2>
+        <p class="lead">Your customers talk naturally, the AI Receptionist handles the rest, and you see every conversation in your own dashboard.</p>
+        <ul class="spotlight-points">
+          <li><span class="num">1</span><div><strong>Customer calls or chats</strong><span>On your website widget or the dedicated phone number.</span></div></li>
+          <li><span class="num">2</span><div><strong>AI handles the conversation</strong><span>Books appointments and answers support questions naturally.</span></div></li>
+          <li><span class="num">3</span><div><strong>Every record saved to your custom database</strong><span>Full conversation history, bookings, and a complete dashboard for your business.</span></div></li>
+        </ul>
+        <a href="#trial" class="btn btn-primary" style="margin-top:1.4rem;">Get my AI Receptionist — free</a>
+      </div>
+
+      <div class="dashboard-preview reveal">
+        <div class="dp-head">
+          <div class="title">Receptionist Dashboard — Today</div>
+          <div class="pill">● Live</div>
+        </div>
+        <div class="dp-stats">
+          <div class="dp-stat"><div class="v">38</div><div class="l">Calls handled</div></div>
+          <div class="dp-stat"><div class="v">29</div><div class="l">Appointments booked</div></div>
+          <div class="dp-stat"><div class="v">97%</div><div class="l">Answered instantly</div></div>
+          <div class="dp-stat"><div class="v">9</div><div class="l">Support queries</div></div>
+        </div>
+        <table class="dp-table">
+          <thead>
+            <tr><th>Customer</th><th>Channel</th><th>Action</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>A. Kapoor</td><td>Phone (IN)</td><td>Booked · Fri 11:00</td><td><span class="tag done">Booked</span></td></tr>
+            <tr><td>R. Mehta</td><td>Website</td><td>Support query</td><td><span class="tag done">Resolved</span></td></tr>
+            <tr><td>J. Singh</td><td>Phone (US)</td><td>Booked · Mon 2:00</td><td><span class="tag partial">Pending confirm</span></td></tr>
+            <tr><td>P. Lopez</td><td>Website</td><td>Re-booked</td><td><span class="tag done">Booked</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Benefits / ROI ===== -->
+  <section id="benefits">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Benefits &amp; ROI</span>
+        <h2>Stop losing calls. Start converting every one.</h2>
+        <p>AI Receptionist replaces voicemail, missed calls, and delayed follow-ups with instant, professional service — every single time.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit reveal">
+          <div class="b-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2DE2E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><h4>Never miss a booking</h4><p>Every call is answered instantly — even at 2 AM, weekends, and holidays.</p></div>
+        </div>
+        <div class="benefit reveal">
+          <div class="b-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#9B7BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 11l-3-3-3 3"/></svg></div>
+          <div><h4>Save staff hours</h4><p>Your team stops answering the same questions and starts focusing on customers.</p></div>
+        </div>
+        <div class="benefit reveal">
+          <div class="b-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2BE88A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+          <div><h4>Complete records &amp; dashboard</h4><p>All conversations and bookings saved to a custom database with a dashboard built for your business.</p></div>
+        </div>
+        <div class="benefit reveal">
+          <div class="b-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+          <div><h4>Scale without hiring</h4><p>Handle hundreds of calls a day with one AI agent — no extra headcount, no missed calls.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple, transparent pricing that pays for itself.</h2>
+        <p>One missed booking can cost more than a month of service.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <div class="p-label">India Business</div>
+          <div class="p-amt">₹2,200</div>
+          <div class="p-per">per month</div>
+          <p class="p-desc">Full AI Receptionist with website widget, inbound India phone number, custom database &amp; dashboard.</p>
+        </div>
+        <div class="price-card featured reveal">
+          <div class="p-label">USA, UK &amp; Global</div>
+          <div class="p-amt">$29</div>
+          <div class="p-per">per month</div>
+          <p class="p-desc">Full AI Receptionist with website widget, USA/UK inbound phone number, custom database &amp; dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Final CTA ===== -->
+  <section id="trial" class="final-cta">
+    <div class="container final-cta-inner">
+      <div class="reveal">
+        <span class="badge"><span class="dot"></span> 60 Days Free · No Credit Card</span>
+        <h2>Get your AI Receptionist and never miss a booking again.</h2>
+        <p class="lead">Set up in minutes. We configure the agent, connect your phone number and website widget, and build your custom dashboard.</p>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Pre-configured agent — all voice &amp; AI processing handled</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Custom database with all conversations &amp; bookings</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No credit card required to start</li>
+        </ul>
+      </div>
+
+      <div class="reveal">
+        <form class="lead-form" id="aireceptionistForm" autocomplete="on">
+          <h3>Claim your free trial</h3>
+          <div class="sub">We'll set up your AI Receptionist within 24 hours.</div>
+          <div class="field">
+            <label for="a-name">Full name</label>
+            <input type="text" id="a-name" name="name" required placeholder="Jane Manager">
+          </div>
+          <div class="field">
+            <label for="a-email">Work email</label>
+            <input type="email" id="a-email" name="email" required placeholder="jane@company.com">
+          </div>
+          <div class="field">
+            <label for="a-phone">Phone (optional)</label>
+            <input type="tel" id="a-phone" name="phone" placeholder="+1 (555) 123-4567">
+          </div>
+          <div class="field">
+            <label for="a-company">Company</label>
+            <input type="text" id="a-company" name="company" required placeholder="Acme Inc.">
+          </div>
+          <div class="field">
+            <label for="a-business">Business type</label>
+            <select id="a-business" name="business_type">
+              <option value="">Select business type</option>
+              <option value="Clinic/Healthcare">Clinic / Healthcare</option>
+              <option value="Salon/Spa">Salon / Spa</option>
+              <option value="Restaurant">Restaurant / Café</option>
+              <option value="Services">Professional Services</option>
+              <option value="Retail">Retail / E-commerce</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <input type="hidden" name="message" value="AI Receptionist free trial request">
+          <button type="submit" class="btn btn-primary btn-block" id="a-submit">Start My Free Trial</button>
+          <div class="form-divider">or</div>
+          <a href="https://wa.me/917703920703" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block">💬 Contact Us on WhatsApp</a>
+          <div class="form-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Your data stays private. No credit card needed.
+          </div>
+          <div class="form-message" id="a-message"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.72-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"/></svg></span> AI Receptionist</div>
+      <span>© 2026 AI Receptionist. A subdomain of renlifeusashop.com · <a href="/" style="color:var(--cyan-2);">← Back to Home</a></span>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <script>
+    // Reveal on scroll
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (e) { e.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+
+    // Work-email validation (block free providers)
+    var blockedDomains = ['gmail.com','yahoo.com','yahoo.co.in','hotmail.com','outlook.com','live.com','aol.com','icloud.com','mail.com','protonmail.com','zoho.com','yandex.com','gmx.com','inbox.com','rediffmail.com'];
+
+    function isWorkEmail(email) {
+      email = email.toLowerCase().trim();
+      var re = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (!re.test(email)) return false;
+      var domain = email.split('@')[1];
+      return blockedDomains.indexOf(domain) === -1;
+    }
+
+    var form = document.getElementById('aireceptionistForm');
+    var submitBtn = document.getElementById('a-submit');
+    var msgBox = document.getElementById('a-message');
+    var emailInput = document.getElementById('a-email');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      msgBox.className = 'form-message';
+      msgBox.textContent = '';
+
+      if (!isWorkEmail(emailInput.value)) {
+        emailInput.classList.add('error');
+        msgBox.className = 'form-message error';
+        msgBox.textContent = 'Please use your work email. Free providers (Gmail, Yahoo, etc.) are not accepted.';
+        return;
+      }
+      emailInput.classList.remove('error');
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      var formData = new FormData(form);
+      try {
+        var resp = await fetch('/aireceptionist/submit', { method: 'POST', body: formData });
+        var result = await resp.json();
+        if (resp.ok) {
+          msgBox.className = 'form-message success';
+          msgBox.textContent = result.message || "Thank you! We'll set up your trial within 24 hours.";
+          form.reset();
+          if (result.trigger_conversion && typeof gtag === 'function') {
+            gtag('event', 'conversion', { 'send_to': 'AW-10790336991/tp1aLCKiXuKkcEN_znZko' });
+          }
+        } else {
+          msgBox.className = 'form-message error';
+          msgBox.textContent = result.detail || 'Something went wrong. Please try again.';
+        }
+      } catch (err) {
+        msgBox.className = 'form-message error';
+        msgBox.textContent = 'Network error. Please check your connection and try again.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Start My Free Trial';
+      }
+    });
+
+    emailInput.addEventListener('input', function () { this.classList.remove('error'); });
+  </script>
+
+  <!-- Default Statcounter code for Sub Domain
+  https://ai.renlifeusashop.com/ -->
+  <script type="text/javascript">
+  var sc_project=13227318; 
+  var sc_invisible=1; 
+  var sc_security="7b4cbd3d"; 
+  </script>
+  <script type="text/javascript"
+  src="https://www.statcounter.com/counter/counter.js"
+  async></script>
+  <noscript><div class="statcounter"><a title="real time web
+  analytics" href="https://statcounter.com/"
+  target="_blank"><img class="statcounter"
+  src="https://c.statcounter.com/13227318/0/7b4cbd3d/1/"
+  alt="real time web analytics"
+  referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+  <!-- End of Statcounter Code -->
+
+</body>
+</html>

@@ -366,6 +366,43 @@ async def view_leads():
         return f"<h1>Error loading leads</h1><p>{str(e)}</p>"
 
 
+@app.get("/aireceptionist", response_class=HTMLResponse)
+async def aireceptionist_page(request: Request):
+    return templates.TemplateResponse("aireceptionist.html", {"request": request})
+
+@app.post("/aireceptionist/submit", response_class=JSONResponse)
+async def aireceptionist_submit(
+    name: str = Form(...),
+    email: str = Form(...),
+    phone: str = Form(None),
+    company: str = Form(None),
+    business_type: str = Form(None),
+    message: str = Form(...)
+):
+    if not is_work_email(email):
+        raise HTTPException(
+            status_code=400,
+            detail="Please use your work email. Free providers are not accepted."
+        )
+    try:
+        conn = sqlite3.connect(DB_PATH)
+        cursor = conn.cursor()
+        cursor.execute(
+            "INSERT INTO leads (name, email, phone, company, business_type, message) VALUES (?,?,?,?,?,?)",
+            (name, email, phone, company, business_type, message)
+        )
+        conn.commit()
+        lead_id = cursor.lastrowid
+        conn.close()
+        return JSONResponse({
+            "success": True,
+            "message": "Thank you! We'll set up your 60-day free trial within 24 hours.",
+            "lead_id": lead_id,
+            "trigger_conversion": True
+        })
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error saving form: {str(e)}")
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
