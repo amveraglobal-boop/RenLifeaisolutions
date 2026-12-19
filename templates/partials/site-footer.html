@@ -1,0 +1,137 @@
+<!-- ===== Shared Site Footer ===== -->
+<style>
+  .rl-footer {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    background: linear-gradient(180deg, #0B1024 0%, #070B1E 100%);
+    color: #C9D1EC;
+    border-top: 1px solid rgba(255,255,255,0.10);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    position: relative;
+    z-index: 1;
+  }
+  .rl-footer * { box-sizing: border-box; }
+  .rl-footer .rl-container { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+  .rl-footer .rl-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 2.2rem;
+    padding: 3.2rem 0 2.4rem;
+  }
+  .rl-footer .rl-brand { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.9rem; }
+  .rl-footer .rl-logo {
+    width: 38px; height: 38px; border-radius: 11px; flex-shrink: 0;
+    background: linear-gradient(135deg, #7C5CFF, #2DE2E6);
+    display: grid; place-items: center;
+    color: #fff; font-weight: 800; font-size: 1.1rem;
+    box-shadow: 0 8px 22px rgba(124,92,255,0.4);
+  }
+  .rl-footer .rl-brand-name { font-size: 1.15rem; font-weight: 800; color: #F4F6FF; letter-spacing: -0.02em; }
+  .rl-footer .rl-brand-name span { color: #5FF0F3; }
+  .rl-footer .rl-desc { font-size: 0.9rem; color: #9AA4C6; max-width: 330px; margin: 0 0 1rem; opacity: 1; }
+  .rl-footer .rl-contact { display: flex; flex-direction: column; gap: 0.45rem; }
+  .rl-footer .rl-contact a { color: #5FF0F3; font-size: 0.88rem; font-weight: 600; text-decoration: none; word-break: break-word; }
+  .rl-footer .rl-contact a:hover { color: #fff; text-decoration: underline; }
+  .rl-footer .rl-col-title {
+    font-size: 0.76rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+    color: #5FF0F3; margin: 0 0 0.9rem; line-height: 1.4;
+  }
+  .rl-footer .rl-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+  .rl-footer .rl-links li { margin: 0; padding: 0; }
+  .rl-footer .rl-links a {
+    display: inline-block; color: #C9D1EC; font-size: 0.9rem; text-decoration: none;
+    padding: 0.12rem 0; transition: color .2s, transform .2s;
+  }
+  .rl-footer .rl-links a:hover { color: #fff; transform: translateX(3px); }
+  .rl-footer .rl-links .rl-tag {
+    display: inline-block; margin-left: 0.4rem; font-size: 0.62rem; font-weight: 700;
+    letter-spacing: 0.04em; padding: 0.1rem 0.42rem; border-radius: 999px;
+    background: rgba(124,92,255,0.18); border: 1px solid rgba(124,92,255,0.35); color: #9B7BFF;
+    vertical-align: middle;
+  }
+  .rl-footer .rl-links .rl-tag.green { background: rgba(43,232,138,0.14); border-color: rgba(43,232,138,0.35); color: #2BE88A; }
+  .rl-footer .rl-bottom {
+    border-top: 1px solid rgba(255,255,255,0.10);
+    padding: 1.2rem 0 1.5rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap;
+    font-size: 0.8rem; color: #8A94B5;
+  }
+  .rl-footer .rl-bottom a { color: #5FF0F3; text-decoration: none; }
+  .rl-footer .rl-bottom a:hover { text-decoration: underline; }
+  @media (max-width: 920px) {
+    .rl-footer .rl-top { grid-template-columns: 1fr 1fr; gap: 1.8rem; }
+  }
+  @media (max-width: 560px) {
+    .rl-footer .rl-top { grid-template-columns: 1fr; gap: 1.6rem; padding: 2.4rem 0 1.8rem; }
+    .rl-footer .rl-links { gap: 0.15rem; }
+    .rl-footer .rl-links a { font-size: 0.95rem; padding: 0.32rem 0; display: block; }
+    .rl-footer .rl-contact a { font-size: 0.92rem; padding: 0.12rem 0; }
+    .rl-footer .rl-bottom { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+
+<footer class="rl-footer" role="contentinfo">
+  <div class="rl-container">
+    <div class="rl-top">
+      <div>
+        <div class="rl-brand">
+          <div class="rl-logo">R</div>
+          <span class="rl-brand-name">RenLife <span>AI</span></span>
+        </div>
+        <p class="rl-desc">AI-powered software to automate, sell, and grow your business — websites, online stores, voice agents, HR tools and more.</p>
+        <div class="rl-contact">
+          <a href="mailto:hello@renlifeusashop.com">hello@renlifeusashop.com</a>
+          <a href="https://wa.me/917703920703" target="_blank" rel="noopener noreferrer">WhatsApp: +91 77039 20703</a>
+          <a href="https://wa.me/14014188465" target="_blank" rel="noopener noreferrer">USA Office (West New York): +1-401-418-8465</a>
+          <a href="tel:01169269744">Delhi Office: 011-69269-744</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="rl-col-title">AI SaaS Products</div>
+        <ul class="rl-links">
+          <li><a href="/aireceptionist">AI Receptionist</a></li>
+          <li><a href="/#tools">HR AI Softwares</a></li>
+          <li><a href="/#tools">Project Management</a></li>
+          <li><a href="/website-and-store">Websites &amp; Online Stores</a></li>
+          <li><a href="/#tools">Accounts AI Softwares (Invoicing, Expense, Inventory etc)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="rl-col-title">Solutions</div>
+        <ul class="rl-links">
+          <li><a href="/taskmanager">Team Task, KPI &amp; KRA Tracking</a><span class="rl-tag">SaaS</span></li>
+          <li><a href="/aireceptionist">AI Customer Support Chatbot</a></li>
+          <li><a href="/website-and-store#custom-website">Custom Business Website</a><span class="rl-tag green">₹999/mo</span></li>
+          <li><a href="/website-and-store#shopify-setup">Shopify Store Setup</a></li>
+          <li><a href="/website-and-store#custom-store">Custom Online Store</a></li>
+          <li><a href="/#tools">WhatsApp Bot &amp; CRM</a></li>
+          <li><a href="/#tools">Custom OAuth / OTP Auth</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="rl-col-title">Company &amp; Support</div>
+        <ul class="rl-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#tools">All Software</a></li>
+          <li><a href="/website-and-store#contact">Get a Quote</a></li>
+          <li><a href="https://wa.me/917703920703" target="_blank" rel="noopener noreferrer">Book a Demo</a></li>
+          <li><a href="https://renlifeusashop.com" target="_blank" rel="noopener noreferrer">renlifeusashop.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rl-bottom">
+      <span>© 2026 Renisma Global Private Limited. All rights reserved.</span>
+      <span>A subdomain of <a href="https://renlifeusashop.com" target="_blank" rel="noopener noreferrer">renlifeusashop.com</a></span>
+    </div>
+  </div>
+</footer>
+<!-- ===== End Shared Site Footer ===== -->

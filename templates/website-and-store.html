@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Custom Websites &amp; Online Stores Built for Growth | RenLife AI</title>
-  <meta name="description" content="Custom business websites from ₹999/month, done-for-you Shopify store setup, and custom-coded online stores from ₹25,000 with full code ownership. We design, deploy and manage everything.">
+  <meta name="description" content="Custom business websites from ₹999/month, done-for-you Shopify store setup, and custom-coded online stores from ₹19,990 with full code ownership. We design, deploy and manage everything.">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10790336991"></script>
@@ -147,6 +147,16 @@
       font-size: 1.12rem; color: var(--text-mid); max-width: 580px; margin-bottom: 1.6rem;
     }
     .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    .hero-price {
+      display: inline-flex; align-items: baseline; gap: 0.45rem; flex-wrap: wrap;
+      margin-bottom: 1.4rem; padding: 0.55rem 1.15rem; border-radius: 14px;
+      background: linear-gradient(120deg, rgba(43,232,138,0.16), rgba(45,226,230,0.10));
+      border: 1px solid rgba(43,232,138,0.42);
+      box-shadow: 0 10px 30px rgba(43,232,138,0.12);
+    }
+    .hero-price .hp-label { font-size: 0.92rem; color: var(--text-mid); font-weight: 600; }
+    .hero-price .hp-amt { font-size: clamp(1.9rem, 4.2vw, 2.7rem); font-weight: 850; color: var(--green); line-height: 1; letter-spacing: -0.02em; }
+    .hero-price .hp-per { font-size: 0.95rem; color: var(--text-mid); font-weight: 600; }
 
     /* ===== Hero Visual (Browser Mockup) ===== */
     .hero-visual { position: relative; perspective: 1600px; }
@@ -233,7 +243,7 @@
     .qj-icon svg { width: 22px; height: 22px; }
     .qj-num { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; color: var(--text-dim); text-transform: uppercase; }
     .qj-card h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 0.3rem; position: relative; z-index: 1; }
-    .qj-price { font-size: 0.88rem; color: var(--cyan-2); font-weight: 700; position: relative; z-index: 1; }
+    .qj-price { font-size: 1rem; color: var(--cyan-2); font-weight: 700; position: relative; z-index: 1; }
     .qj-arrow { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.9rem; font-size: 0.85rem; font-weight: 700; color: var(--text-mid); position: relative; z-index: 1; }
     .qj-arrow svg { width: 14px; height: 14px; transition: transform .2s; }
     .qj-card:hover .qj-arrow { color: var(--cyan-2); }
@@ -290,6 +300,8 @@
     .price-box .pb-label { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan-2); }
     .price-box .pb-amt { font-size: clamp(2rem, 4vw, 2.7rem); font-weight: 850; line-height: 1.1; margin: 0.4rem 0 0.1rem; }
     .price-box .pb-amt span { font-size: 1rem; font-weight: 600; color: var(--text-dim); }
+    .price-box .pb-amt.pb-amt-xl { font-size: clamp(2.9rem, 7vw, 4.3rem); color: var(--green); letter-spacing: -0.03em; }
+    .price-box .pb-amt.pb-amt-xl span { font-size: 1.15rem; color: var(--text-mid); }
     .price-box .pb-note { font-size: 0.85rem; color: var(--text-mid); margin-bottom: 1.2rem; }
     .price-box .pb-list { list-style: none; margin-bottom: 1.3rem; }
     .price-box .pb-list li { font-size: 0.86rem; color: var(--text-mid); padding: 0.3rem 0 0.3rem 1.4rem; position: relative; }
@@ -422,9 +434,10 @@
   <header class="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <span class="badge"><span class="dot"></span> Websites from ₹999/mo · Custom stores from ₹25,000</span>
+        <span class="badge"><span class="dot"></span> Websites from ₹999/mo · Custom stores from ₹19,990</span>
         <h1>Custom Websites &amp; <span class="grad">High-Speed Online Stores</span> Built for Your Business</h1>
         <p class="lead">Whether you need a fast modern business website, a quick Shopify launch, or a custom-coded online store with full code ownership — we design, deploy, and manage everything for you.</p>
+        <div class="hero-price"><span class="hp-label">Custom websites starting at just</span> <span class="hp-amt">₹999</span><span class="hp-per">/month</span></div>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
           <a href="#compare" class="btn btn-ghost">Compare your options →</a>
@@ -479,7 +492,7 @@
             <span class="qj-num">Option 1</span>
           </div>
           <h3>Custom Business Website</h3>
-          <div class="qj-price">Starts at ₹999/month</div>
+          <div class="qj-price" style="font-size:1.2rem;color:var(--green);">Starts at ₹999/month</div>
           <span class="qj-arrow">See what's included <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/></svg></span>
         </a>
 
@@ -499,7 +512,7 @@
             <span class="qj-num">Option 3</span>
           </div>
           <h3>Custom-Coded Online Store</h3>
-          <div class="qj-price">Starts at ₹25,000</div>
+          <div class="qj-price">Starts at ₹19,990</div>
           <span class="qj-arrow">Compare vs Shopify <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/></svg></span>
         </a>
       </div>
@@ -547,7 +560,7 @@
 
         <div class="price-box reveal">
           <div class="pb-label">Starter Plan</div>
-          <div class="pb-amt">₹999 <span>/ month</span></div>
+          <div class="pb-amt pb-amt-xl">₹999 <span>/ month</span></div>
           <div class="pb-note">Everything you need to launch and stay online.</div>
           <ul class="pb-list">
             <li>Up to 5 custom React pages</li>
@@ -643,7 +656,7 @@
         <div class="option-card reveal">
           <span class="oc-tag">One-Time</span>
           <h3>Custom Build &amp; Setup</h3>
-          <div class="pb-amt" style="font-size:2rem; margin:0.3rem 0;">₹25,000 <span style="font-size:0.9rem; font-weight:600; color:var(--text-dim);">starting</span></div>
+          <div class="pb-amt" style="font-size:2rem; margin:0.3rem 0;">₹19,990 <span style="font-size:0.9rem; font-weight:600; color:var(--text-dim);">starting</span></div>
           <p style="color:var(--text-mid); font-size:0.88rem;">Complete storefront, admin dashboard, payments &amp; logistics integration.</p>
         </div>
         <div class="option-card reveal">
@@ -771,7 +784,7 @@
               <option value="">Select a service</option>
               <option value="Custom Website">Custom Business Website (₹999/mo)</option>
               <option value="Shopify Setup">Shopify Store Setup</option>
-              <option value="Custom Online Store">Custom-Coded Online Store (₹25,000+)</option>
+              <option value="Custom Online Store">Custom-Coded Online Store (₹19,990+)</option>
               <option value="Not Sure Yet">Not sure yet — help me choose</option>
             </select>
           </div>
@@ -793,13 +806,7 @@
     </div>
   </section>
 
-  <!-- ===== Footer ===== -->
-  <footer>
-    <div class="container footer-inner">
-      <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span> RenLife Web &amp; Store</div>
-      <span>© 2026 RenLife AI. A subdomain of renlifeusashop.com · <a href="/" style="color:var(--cyan-2);">← Back to Home</a></span>
-    </div>
-  </footer>
+  {% include "partials/site-footer.html" %}
 
   <!-- ===== Scripts ===== -->
   <script>
